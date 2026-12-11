@@ -1,6 +1,6 @@
 # NgomongYuk — Deep Learning NLU
 
-Pipeline eksperimen **Joint Intent Classification (12 intent)** + **Slot Filling (5 slot / 11 BIO tag)** menggunakan custom PyTorch **`JointIndoBERT`** (`indobenchmark/indobert-base-p1`) untuk **COMP6826001 Final Project**.
+Pipeline eksperimen **Joint Intent Classification (12 intent)** + **Slot Filling (5 slot / 11 BIO tag)** menggunakan custom PyTorch **`JointIndoBERT`** (`indobenchmark/indobert-base-p1`) untuk **Final Project Deep Learning**.
 
 ---
 
