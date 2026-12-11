@@ -1,0 +1,265 @@
+{
+  "panduan_review": {
+    "assignee": "Orang 1",
+    "intents_dipegang": ["add_order", "order_summary"],
+    "total_structures": 30,
+    "konteks_aplikasi": "NgomongYuk — asisten pemesanan makanan/minuman drive-thru (5 menu aplikasi: Ayam Crispy, Es Teh Manis, Paket Nasi Ayam, Cheeseburger, Air Mineral).",
+    "apa_yang_perlu_dicek_manual": [
+      "1. Pastikan 15 struktur di 'add_order' benar-benar punya variasi susunan kalimat yang berbeda-beda (aktif, menu di depan/inversi, tanpa kata kerja, 2 menu sekaligus, pakai nomor menu, pakai rujukan 'yang pertama').",
+      "2. Pastikan 15 struktur di 'order_summary' fokus menanyakan daftar pesanan sementara atau total harga tagihan — jangan sampai kalimatnya terdengar seperti konfirmasi selesai/kirim pesanan ('confirm_order') atau tanya harga 1 menu sebelum pesan ('query_menu').",
+      "3. Bebas ubah kata bahasa Indonesianya supaya makin luwes seperti obrolan pelanggan sehari-hari (usahakan edit minimal 3-5 kalimat & catat di 'review_note' sebagai bukti verifikasi manual laporan).",
+      "4. JANGAN ubah ejaan placeholder kurung kurawal: {menu}, {qty}, {variant}, {num}, {ref}, {polite}, {addr}, {tail}.",
+      "5. Catatan penting: {num} sudah otomatis berisi kata 'nomor ...' (misal 'nomor satu'), dan {ref} sudah berisi kata 'yang ...' (misal 'yang pertama' / 'yang tadi'). Jadi JANGAN tulis 'nomor {num}' atau 'yang {ref}'.",
+      "6. Kata di dalam kurung siku [pilihan1|pilihan2] adalah variasi sinonim kata biasa (bukan slot). Boleh ditambah/diedit atau ditulis kata biasa saja.",
+      "7. Kalau satu baris sudah oke, ubah 'verified' jadi true."
+    ]
+  },
+  "intents": {
+    "add_order": [
+      {
+        "structure_id": "add_order_01",
+        "grammar_style": "Kalimat aktif standar (Subjek + Kata Kerja + Jumlah + Menu)",
+        "pattern": "[saya|aku] [mau|ingin] [pesan|order|beli] {qty} {menu} {tail}",
+        "example": "saya mau pesan dua ayam crispy ya",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "add_order_02",
+        "grammar_style": "Inversi lisan (Menu + -nya di depan, Jumlah di belakang)",
+        "pattern": "{polite} {menu} nya {qty} {tail} {addr}",
+        "example": "tolong ayam crispy nya dua ya mbak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} ('ya mbak') agar lebih natural dalam ragam lisan"
+      },
+      {
+        "structure_id": "add_order_03",
+        "grammar_style": "Permintaan langsung tanpa angka dan tanpa varian (Verb + Aku/Saya + Menu)",
+        "pattern": "[bungkusin|siapin] [aku|saya] {menu} {tail}",
+        "example": "bungkusin aku ayam crispy dong",
+        "verified": true,
+        "review_note": "Dirombak agar tidak memakai 'bikinin/kasih' dan 'yang {variant}' yang rawan bertabrakan dengan update_note serta add_order_04; menjadi wakil pesanan 1 menu polos tanpa {qty}"
+      },
+      {
+        "structure_id": "add_order_04",
+        "grammar_style": "Fokus menu + varian di depan, jumlah di ujung",
+        "pattern": "{menu} yang {variant} [minta|pesan|ambil] {qty} {tail}",
+        "example": "es teh manis yang tanpa es minta dua aja",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "add_order_05",
+        "grammar_style": "Elipsis pendek langsung (Jumlah + Menu + Varian tanpa kata kerja)",
+        "pattern": "{qty} {menu} {variant} {tail} {addr}",
+        "example": "dua cheeseburger extra keju dong kak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} ('dong kak') agar tidak menghasilkan kombinasi kaku seperti 'kak dong'"
+      },
+      {
+        "structure_id": "add_order_06",
+        "grammar_style": "Pesan memakai Nomor Menu di layar",
+        "pattern": "{polite} [untuk|buat] menu {num} [saya mau|aku ambil] {qty} {tail} {addr}",
+        "example": "permisi untuk menu nomor satu saya mau dua ya mbak",
+        "verified": true,
+        "review_note": "Menghapus kata baku 'sebanyak' dan menggantinya ke pola lisan 'untuk/buat menu {num} saya mau/aku ambil {qty}' agar natural serta tidak mengulang pola 01 maupun klitik '-nya' pada 02"
+      },
+      {
+        "structure_id": "add_order_07",
+        "grammar_style": "Pesan Nomor Menu + Varian polos (tanpa 'yang') + Jumlah di akhir",
+        "pattern": "[orderin|masukin] {num} {variant} nya {qty} {tail}",
+        "example": "masukin nomor dua tanpa es nya dua ya",
+        "verified": true,
+        "review_note": "Menghapus 'catet/tambahin/keranjang' dan menambah {qty} agar tidak rancu dengan update_note; menyesuaikan varian nomor dua ke 'tanpa es' sesuai menu.json"
+      },
+      {
+        "structure_id": "add_order_08",
+        "grammar_style": "Menambah item menu baru ke pesanan berjalan ('sekalian sama/plus ...')",
+        "pattern": "sekalian [sama|plus] {menu} {qty} {tail}",
+        "example": "sekalian sama air mineral satu ya",
+        "verified": true,
+        "review_note": "Menghapus kata 'tambah' (rawan bentrok update_quantity), merapikan format tanpa spasi di kurung siku, dan membedakan pola dari Verb+{menu}+{qty} pada add_order_10"
+      },
+      {
+        "structure_id": "add_order_09",
+        "grammar_style": "Multi-item langsung tanpa kata kerja (Qty + Menu + Konjungsi + Qty + Menu)",
+        "pattern": "{qty} {menu} [sama|dan|plus|terus] {qty} {menu} {tail}",
+        "example": "dua ayam crispy sama dua es teh manis dong",
+        "verified": true,
+        "review_note": "Menghapus awalan 'saya mau/pesan' agar tidak tumpang tindih dengan pembuka add_order_01"
+      },
+      {
+        "structure_id": "add_order_10",
+        "grammar_style": "Kalimat preferensi dengan klausa kontras varian ('tapi yang ...')",
+        "pattern": "[maunya|kalau boleh] {menu} {qty} tapi yang {variant} {tail}",
+        "example": "maunya ayam crispy dua tapi yang pedas ya",
+        "verified": true,
+        "review_note": "Menghapus awalan 'saya/aku pilih' agar tidak bertabrakan dengan pembuka add_order_01 serta membedakan susunan dari add_order_08"
+      },
+      {
+        "structure_id": "add_order_11",
+        "grammar_style": "Memesan berdasarkan rujukan rekomendasi asisten (mis. 'yang pertama satu')",
+        "pattern": "{ref} {qty} {tail}",
+        "example": "yang pertama satu ya",
+        "verified": true,
+        "review_note": "Menghapus kata 'porsi' (kurang cocok untuk minuman) dan 'aja' (agar tidak ganda dengan {tail})"
+      },
+      {
+        "structure_id": "add_order_12",
+        "grammar_style": "Kalimat tanya sopan memesan lewat rujukan rekomendasi (tanpa angka)",
+        "pattern": "bisa [pesenin|ambilin] {ref} nggak {addr}",
+        "example": "bisa pesenin yang kedua nggak mbak",
+        "verified": true,
+        "review_note": "Diganti dari pola 'bisa minta {qty} {menu}' yang mengulang add_order_01; menjadi struktur {ref} ke-2 sekaligus melatih pertanyaan 'bisa...nggak' agar tidak jadi shortcut update/remove"
+      },
+      {
+        "structure_id": "add_order_13",
+        "grammar_style": "Inversi urutan Jumlah sebelum Rujukan dengan topik nominal ('pesennya/ordernya')",
+        "pattern": "[pesennya|ordernya] {qty} [buat|untuk] {ref} {tail}",
+        "example": "pesennya dua buat yang pertama ya",
+        "verified": true,
+        "review_note": "Membalik urutan slot menjadi {qty} sebelum {ref} dengan pembuka nominal 'pesennya/ordernya' agar tidak mengulang urutan {ref} {qty} milik add_order_11"
+      },
+      {
+        "structure_id": "add_order_14",
+        "grammar_style": "Multi-item campuran Nomor Menu di awal + Menu di akhir",
+        "pattern": "{num} [ambil|minta] {qty} [sama|terus|dan] {menu} {qty} {tail}",
+        "example": "nomor satu ambil dua terus es teh manis satu ya",
+        "verified": true,
+        "review_note": "Mengganti pola lama yang mirip add_order_05 menjadi pesan 2 item campuran ({num} + {menu}) agar pola nomor menu dan multi-item masing-masing punya 3 variasi untuk Train, Val, dan Test"
+      },
+      {
+        "structure_id": "add_order_15",
+        "grammar_style": "Multi-item tanpa angka dengan varian polos pada item kedua",
+        "pattern": "[pesen|ambil|beli] {menu} [dan|sama] {menu} {variant} {tail} {addr}",
+        "example": "pesen ayam crispy sama es teh manis tanpa es ya mbak",
+        "verified": true,
+        "review_note": "Menghapus '{menu} nya {qty}' maupun pengulangan '{menu} {qty}'; diganti multi-item tanpa {qty} dengan varian polos di item kedua, serta urutan akhir {tail} {addr}"
+      }
+    ],
+    "order_summary": [
+      {
+        "structure_id": "order_summary_01",
+        "grammar_style": "Pertanyaan langsung isi pesanan saat ini",
+        "pattern": "[pesanan|orderan] [saya|aku|kita] [udah|sudah] ada apa aja {addr}",
+        "example": "pesanan saya udah ada apa aja mbak",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "order_summary_02",
+        "grammar_style": "Permintaan membacakan pesanan sementara",
+        "pattern": "{polite} [bacain|sebutin] [pesanan|orderan] [saya|aku] {tail}",
+        "example": "tolong bacain pesanan saya dong",
+        "verified": true,
+        "review_note": "Menghapus kata 'dulu' dan 'daftar' agar kerangka kalimat terpisah dari order_summary_04 serta tidak terlalu mirip query_menu_10"
+      },
+      {
+        "structure_id": "order_summary_03",
+        "grammar_style": "Pertanyaan total tagihan keseluruhan",
+        "pattern": "[total|total harga] semuanya jadi berapa {tail} {addr}",
+        "example": "total semuanya jadi berapa ya mas",
+        "verified": true,
+        "review_note": "Membalik urutan akhir ke {tail} {addr} ('ya mas') dan memisahkan kata 'tagihan' agar tidak tumpang tindih dengan order_summary_06"
+      },
+      {
+        "structure_id": "order_summary_04",
+        "grammar_style": "Minta verifikasi kesesuaian keranjang pesanan (hard negative ke-1 terhadap confirm_order)",
+        "pattern": "{polite} [cek|pastiin] [pesanan|keranjang] [saya|aku] udah bener belum",
+        "example": "tolong cek pesanan saya udah bener belum",
+        "verified": true,
+        "review_note": "Menghapus 'dulu' agar tidak overlap dengan order_summary_11; mempertahankan 'udah bener belum' sebagai pasangan hard negative dengan order_summary_10 ('udah bener nggak')"
+      },
+      {
+        "structure_id": "order_summary_05",
+        "grammar_style": "Tanya akumulasi biaya sampai titik ini",
+        "pattern": "sampai [sekarang|sini] udah [habis|kena] berapa {addr}",
+        "example": "sampai sekarang udah habis berapa mbak",
+        "verified": true,
+        "review_note": "Menghapus kata redundan 'totalnya' agar tidak tumpang tindih dengan pola total di order_summary_03/11"
+      },
+      {
+        "structure_id": "order_summary_06",
+        "grammar_style": "Kalimat pengandaian hitung total",
+        "pattern": "kalau dihitung semua [tagihannya|biayanya] berapaan {tail}",
+        "example": "kalau dihitung semua tagihannya berapaan sih",
+        "verified": true,
+        "review_note": "Membedakan kosakata dari order_summary_03 ('semuanya/total') menjadi 'semua [tagihannya|biayanya]'"
+      },
+      {
+        "structure_id": "order_summary_07",
+        "grammar_style": "Minta rekap sebelum menyelesaikan pesanan (hard negative terhadap confirm_order)",
+        "pattern": "sebelum [bayar|dikirim|lanjut] minta [ringkasan|list] pesanannya {tail} {addr}",
+        "example": "sebelum bayar minta list pesanannya dong kak",
+        "verified": true,
+        "review_note": "Mengganti 'rangkuman' menjadi 'list' agar lebih lisan natural; mempertahankan 'dikirim|lanjut' sebagai hard negative dan berbagi kata 'ringkasan/pesanannya' dengan order_summary_09/10"
+      },
+      {
+        "structure_id": "order_summary_08",
+        "grammar_style": "Pertanyaan langsung isi keranjang dengan kata tanya di awal kalimat",
+        "pattern": "apa [aja|saja] isi keranjang [saya|aku] sekarang {addr}",
+        "example": "apa aja isi keranjang saya sekarang mbak",
+        "verified": true,
+        "review_note": "Diubah dari 'tadi menu yang udah tercatat di sistem apa aja' agar tidak kaku, tidak mengulang pola '... udah ... apa aja' (01/15) maupun 'yang masuk di' (10), dan tidak mirip query_menu"
+      },
+      {
+        "structure_id": "order_summary_09",
+        "grammar_style": "Permintaan singkat ringkasan pesanan (frasa pendek tanpa kata kerja)",
+        "pattern": "[rekap|ringkasan] [orderan|pesanannya] {tail} {addr}",
+        "example": "ringkasan pesanannya dong mbak",
+        "verified": true,
+        "review_note": "Menambahkan 'ringkasan' dan 'pesanannya' agar selaras dengan order_summary_07 di split berbeda serta tetap menjadi variasi kalimat pendek"
+      },
+      {
+        "structure_id": "order_summary_10",
+        "grammar_style": "Pertanyaan konfirmasi daftar pesanan dengan 'udah bener nggak' (hard negative ke-2 terhadap confirm_order)",
+        "pattern": "daftar pesanannya udah [bener|sesuai] nggak {tail} {addr}",
+        "example": "daftar pesanannya udah bener nggak ya mbak",
+        "verified": true,
+        "review_note": "Mengganti kalimat kaku 'yang masuk di keranjang' menjadi pasangan hard negative ke-2 yang menguji frasa 'udah bener' dengan penanya 'nggak' (bukan 'belum' seperti 04)"
+      },
+      {
+        "structure_id": "order_summary_11",
+        "grammar_style": "Permintaan singkat cek total tagihan (kalimat pendek)",
+        "pattern": "[cek|liat] [total|tagihan] dulu {tail} {addr}",
+        "example": "cek tagihan dulu ya mbak",
+        "verified": true,
+        "review_note": "Diganti dari '[totalnya|semuanya] berapa' yang hampir kembar dengan order_summary_03, tetap berbentuk kalimat pendek natural"
+      },
+      {
+        "structure_id": "order_summary_12",
+        "grammar_style": "Kalimat tanya sopan 'bisa ... nggak' untuk meninjau ulang pesanan",
+        "pattern": "bisa [tunjukin|review] [orderan|pesanan] [saya|aku] nggak {addr}",
+        "example": "bisa review pesanan saya nggak mbak",
+        "verified": true,
+        "review_note": "Menghapus frasa 'yang tadi' (konflik label BIO dengan slot {ref}) dan mengubah kerangka yang sebelumnya kembar dengan order_summary_02 menjadi kalimat tanya 'bisa ... nggak'"
+      },
+      {
+        "structure_id": "order_summary_13",
+        "grammar_style": "Permintaan sopan melihat rincian pesanan beserta harganya",
+        "pattern": "boleh liat [rincian|detail] [pesanan|orderan] sama harganya {addr}",
+        "example": "boleh liat rincian pesanan sama harganya kak",
+        "verified": true,
+        "review_note": "Memperbaiki susunan kaku 'rincian ... apa aja' dan menghapus 'tunjukin' agar tidak tumpang tindih dengan order_summary_12"
+      },
+      {
+        "structure_id": "order_summary_14",
+        "grammar_style": "Pertanyaan kewajiban nominal yang harus dibayar",
+        "pattern": "[saya|aku] [harus|mesti] bayar berapa {tail} {addr}",
+        "example": "saya harus bayar berapa ya mbak",
+        "verified": true,
+        "review_note": "Mengganti kalimat kaku 'mau denger dulu daftar pesanan sementaranya' yang mengulang order_summary_02 dan membalik ekor ke {tail} {addr}"
+      },
+      {
+        "structure_id": "order_summary_15",
+        "grammar_style": "Sapaan di depan + tanya riwayat item yang sudah dipesan",
+        "pattern": "{addr} sejauh ini [aku|saya] [mesen|order] apa aja {tail}",
+        "example": "mas sejauh ini aku order apa aja ya",
+        "verified": true,
+        "review_note": "Menghapus kata 'barusan' dan 'udah', serta mengganti 'ambil' menjadi 'order' agar lebih natural untuk obrolan drive-thru"
+      }
+    ]
+  }
+}
+
+

@@ -1,0 +1,263 @@
+{
+  "panduan_review": {
+    "assignee": "Orang 3",
+    "intents_dipegang": ["remove_item", "cancel_order"],
+    "total_structures": 30,
+    "konteks_aplikasi": "NgomongYuk — asisten pemesanan makanan/minuman drive-thru (5 menu aplikasi: Ayam Crispy, Es Teh Manis, Paket Nasi Ayam, Cheeseburger, Air Mineral).",
+    "apa_yang_perlu_dicek_manual": [
+      "1. Tugas krusial Orang 3: pastikan batas antara 'remove_item' vs 'cancel_order' SANGAT JELAS!",
+      "   - 'remove_item': membatalkan/menghapus SATU item tertentu saja dari keranjang (selalu menunjuk item spesifik pakai {menu}, {ref}, atau {num}).",
+      "   - 'cancel_order': membatalkan SELURUH pesanan / kosongkan keranjang / reset dari awal (TIDAK menunjuk 1 menu tertentu).",
+      "2. Jangan sampai ada kalimat di 'remove_item' yang lupa menyebut item ({menu}/{ref}/{num}) seperti cuma bilang 'nggak jadi deh', karena itu bakal rancu sama 'cancel_order'!",
+      "3. Bebas perhalus kata bahasa Indonesianya supaya makin luwes seperti obrolan pelanggan sehari-hari (usahakan edit minimal 3-5 kalimat & catat di 'review_note' buat laporan).",
+      "4. JANGAN ubah ejaan placeholder kurung kurawal: {menu}, {qty}, {variant}, {num}, {ref}, {polite}, {addr}, {tail}.",
+      "5. Catatan penting: {num} sudah berisi 'nomor ...' dan {ref} sudah berisi 'yang ...'. Jadi JANGAN tulis 'nomor {num}' atau 'yang {ref}'. Kalau sudah oke, ubah 'verified' jadi true."
+    ]
+  },
+  "intents": {
+    "remove_item": [
+      {
+        "structure_id": "remove_item_01",
+        "grammar_style": "Perintah aktif menghapus menu spesifik dari keranjang",
+        "pattern": "{polite} [hapus|buang|keluarin] {menu} dari [pesanan|keranjang] {tail}",
+        "example": "tolong hapus cheeseburger dari keranjang ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_02",
+        "grammar_style": "Subjek menu di depan + ungkapan batal/nggak jadi",
+        "pattern": "{menu} nya [nggak jadi|gak usah|batal] dipesan {addr} {tail}",
+        "example": "es teh manis nya nggak jadi dipesan mbak deh",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_03",
+        "grammar_style": "Kata kerja batalin + pembatas 'yang {menu} aja'",
+        "pattern": "[batalin|cancel] yang {menu} aja {addr} {tail}",
+        "example": "batalin yang air mineral aja mas dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_04",
+        "grammar_style": "Perintah hapus memakai rujukan konteks ({ref})",
+        "pattern": "{polite} [hapus|batalin|coret] {ref} aja {addr} {tail}",
+        "example": "tolong hapus yang tadi aja kak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_05",
+        "grammar_style": "Subjek rujukan di depan + kata kerja pasif dihapus",
+        "pattern": "{ref} [dihapus|dibatalkan|dicoret] aja {addr} {tail}",
+        "example": "pesanan terakhir dihapus aja mbak deh",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_06",
+        "grammar_style": "Menghapus item spesifik berdasarkan Nomor Menu",
+        "pattern": "{polite} [hapus|batalin|coret] pesanan {num} nya {addr}",
+        "example": "tolong coret pesanan nomor satu nya mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_07",
+        "grammar_style": "Ungkapan lisan tidak jadi membeli menu tertentu",
+        "pattern": "[aku|saya] [nggak jadi|gak usah] ambil {menu} nya {addr} {tail}",
+        "example": "aku gak usah ambil paket nasi ayam nya mas ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_08",
+        "grammar_style": "Kalimat tanya sopan meminta hapus satu menu",
+        "pattern": "bisa [hapusin|keluarin] {menu} dari daftar pesanan nggak {addr}",
+        "example": "bisa keluarin ayam crispy dari daftar pesanan nggak kak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_09",
+        "grammar_style": "Koreksi spontan skip satu item rujukan",
+        "pattern": "[eh|maaf] {addr} buat {ref} [gak jadi|skip] aja {tail}",
+        "example": "maaf mbak buat item pertama skip aja deh",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_10",
+        "grammar_style": "Kalimat pasif mencoret menu yang tadi disebut",
+        "pattern": "{menu} yang tadi [dicoret|diilangin|dihapus] aja {addr} {tail}",
+        "example": "cheeseburger yang tadi dicoret aja mas dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_11",
+        "grammar_style": "Fokus Nomor Menu di depan tidak usah dimasukkan",
+        "pattern": "untuk {num} nya [batal|nggak usah] dimasukin ke orderan {tail}",
+        "example": "untuk nomor dua nya nggak usah dimasukin ke orderan ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_12",
+        "grammar_style": "Kontras mempertahankan item lain tapi menghapus 1 menu ini",
+        "pattern": "yang lain tetep lanjut tapi {menu} nya [hapus|jangan] {addr}",
+        "example": "yang lain tetep lanjut tapi air mineral nya hapus mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_13",
+        "grammar_style": "Mengeluarkan rujukan dari list pesanan",
+        "pattern": "[keluarin|buang] {ref} dari list pesanan [saya|aku] {addr} {tail}",
+        "example": "keluarin yang barusan dari list pesanan saya kak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_14",
+        "grammar_style": "Gaya ralat eksplisit membatalkan satu menu",
+        "pattern": "ralat {addr} {menu} nya jangan jadi dimasukin {tail}",
+        "example": "ralat mas es teh manis nya jangan jadi dimasukin deh",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "remove_item_15",
+        "grammar_style": "Permintaan sopan membatalkan rujukan tertentu",
+        "pattern": "boleh [batalin|hapusin] {ref} aja nggak {addr}",
+        "example": "boleh batalin yang kedua aja nggak mbak",
+        "verified": false,
+        "review_note": ""
+      }
+    ],
+    "cancel_order": [
+      {
+        "structure_id": "cancel_order_01",
+        "grammar_style": "Perintah aktif membatalkan seluruh pesanan",
+        "pattern": "{polite} [batalin|batalkan|cancel] [semua|seluruh] [pesanan|orderan] saya {addr} {tail}",
+        "example": "tolong batalin semua pesanan saya mbak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_02",
+        "grammar_style": "Perintah mengosongkan seluruh isi keranjang",
+        "pattern": "[hapus|kosongin|bersihin] semua isi [keranjang|pesanan] nya {addr} {tail}",
+        "example": "kosongin semua isi keranjang nya mas aja",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_03",
+        "grammar_style": "Permintaan maaf tidak jadi memesan semuanya",
+        "pattern": "[maaf|sori] {addr} [saya|aku] [nggak jadi|gak jadi] [pesan|order] semuanya {tail}",
+        "example": "maaf kak aku gak jadi pesan semuanya deh",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_04",
+        "grammar_style": "Meminta reset / mulai ulang pemesanan dari nol",
+        "pattern": "{polite} [ulang|mulai ulang|reset] [pesanannya|orderannya] dari [awal|nol] {addr} {tail}",
+        "example": "tolong ulang pesanannya dari awal mbak dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_05",
+        "grammar_style": "Kalimat pasif seluruh orderan dibatalkan",
+        "pattern": "[semua|seluruh] [pesanan|orderan] tadi [dibatalin|dicancel|dihapus] aja {addr}",
+        "example": "seluruh orderan tadi dibatalin aja mas",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_06",
+        "grammar_style": "Ungkapan berubah pikiran tidak jadi beli apa pun",
+        "pattern": "kayaknya [aku|saya] [nggak jadi|batal] [beli|mesen] apa apa dulu {addr} {tail}",
+        "example": "kayaknya aku nggak jadi mesen apa apa dulu mbak deh",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_07",
+        "grammar_style": "Perintah singkat cancel total",
+        "pattern": "[batal|cancel] total semuanya aja {addr} {tail}",
+        "example": "cancel total semuanya aja kak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_08",
+        "grammar_style": "Meminta menghentikan sesi pemesanan",
+        "pattern": "{polite} [stop|tutup|hentikan] aja sesi pemesanannya saya batal {addr}",
+        "example": "tolong stop aja sesi pemesanannya saya batal mas",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_09",
+        "grammar_style": "Kalimat tanya sopan untuk membatalkan semua yang dipesan",
+        "pattern": "bisa [batalin|reset] semua yang barusan [saya|aku] pesan nggak {addr}",
+        "example": "bisa batalin semua yang barusan saya pesan nggak mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_10",
+        "grammar_style": "Gaya kasual membatalkan seluruh order",
+        "pattern": "udah gak usah jadi semua [pesanannya|orderannya] {addr} {tail}",
+        "example": "udah gak usah jadi semua pesanannya kak aja",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_11",
+        "grammar_style": "Minta menghapus semua item yang tercatat sejak awal",
+        "pattern": "hapus aja semua menu yang udah dicatat dari awal {addr} {tail}",
+        "example": "hapus aja semua menu yang udah dicatat dari awal mas ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_12",
+        "grammar_style": "Mengaku salah pesan semua lalu minta reset",
+        "pattern": "salah semua tadi {addr} [reset|kosongkan] keranjangnya dari awal {tail}",
+        "example": "salah semua tadi mbak reset keranjangnya dari awal dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_13",
+        "grammar_style": "Pernyataan formal membatalkan transaksi",
+        "pattern": "[saya|kami] mau [membatalkan|batalin] seluruh transaksi ini {addr}",
+        "example": "saya mau membatalkan seluruh transaksi ini kak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_14",
+        "grammar_style": "Subjek keranjang di depan + pasif direset total",
+        "pattern": "keranjang pesanannya [direset|dikosongin] total aja {addr} {tail}",
+        "example": "keranjang pesanannya direset total aja mbak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "cancel_order_15",
+        "grammar_style": "Konteks batal mampir / batal order hari ini",
+        "pattern": "maaf {addr} gak jadi order sekarang batalin semuanya {tail}",
+        "example": "maaf mas gak jadi order sekarang batalin semuanya ya",
+        "verified": false,
+        "review_note": ""
+      }
+    ]
+  }
+}

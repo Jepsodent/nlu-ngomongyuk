@@ -1,0 +1,385 @@
+{
+  "panduan_review": {
+    "assignee": "Orang 5",
+    "intents_dipegang": ["greeting", "repeat", "other"],
+    "total_structures": 45,
+    "konteks_aplikasi": "NgomongYuk — asisten pemesanan makanan/minuman drive-thru (5 menu aplikasi: Ayam Crispy, Es Teh Manis, Paket Nasi Ayam, Cheeseburger, Air Mineral).",
+    "apa_yang_perlu_dicek_manual": [
+      "1. Ketiga intent ini adalah kalimat pendek TANPA slot menu:",
+      "   - 'greeting': sapaan pembuka saat baru datang ke loket/layar drive-thru (belum menyebut nama menu yang mau dipesan!).",
+      "   - 'repeat': meminta asisten mengulang ucapan terakhirnya karena suara kurang terdengar / terlalu cepat (JANGAN sampai terdengar seperti minta bacakan daftar keranjang 'order_summary'!).",
+      "   - 'other': obrolan atau pertanyaan pelanggan di luar pemesanan menu (metode pembayaran QRIS/tunai, jam buka, lokasi toilet/parkir, minta tunggu sebentar, ucapan terima kasih).",
+      "2. Bebas perhalus kata bahasa Indonesianya supaya makin natural seperti obrolan pelanggan sehari-hari (usahakan edit minimal 3-5 kalimat & catat di 'review_note' buat laporan).",
+      "3. JANGAN ubah ejaan placeholder kurung kurawal: {polite}, {addr}, {tail}. Kata di dalam [pilihan1|pilihan2] adalah variasi sinonim biasa.",
+      "4. Kalau satu baris sudah dicek & oke, ubah 'verified' jadi true."
+    ]
+  },
+  "intents": {
+    "greeting": [
+      {
+        "structure_id": "greeting_01",
+        "grammar_style": "Sapaan kasual halo/hai pendek",
+        "pattern": "[halo|hai|hi] {addr} {tail}",
+        "example": "halo mbak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_02",
+        "grammar_style": "Salam waktu standar (pagi/siang/sore/malam)",
+        "pattern": "selamat [pagi|siang|sore|malam] {addr}",
+        "example": "selamat siang mas",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_03",
+        "grammar_style": "Salam pembuka sopan permisi di loket",
+        "pattern": "[permisi|punten] {addr} selamat [pagi|siang|malam]",
+        "example": "permisi mbak selamat malam",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_04",
+        "grammar_style": "Salam assalamualaikum",
+        "pattern": "assalamualaikum {addr}",
+        "example": "assalamualaikum kak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_05",
+        "grammar_style": "Sapaan halo diikuti maksud baru mulai mau order (tanpa sebut menu)",
+        "pattern": "[halo|permisi] {addr} [saya|aku] mau mulai pesan nih {tail}",
+        "example": "halo mbak saya mau mulai pesan nih ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_06",
+        "grammar_style": "Sapaan pendek waktu tanpa kata 'selamat'",
+        "pattern": "[pagi|siang|sore|malam] {addr} bisa mulai order {tail}",
+        "example": "siang mas bisa mulai order ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_07",
+        "grammar_style": "Panggilan cek apakah loket/asisten aktif",
+        "pattern": "[halo|permisi] {addr} udah bisa melayani pesanan belum",
+        "example": "permisi kak udah bisa melayani pesanan belum",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_08",
+        "grammar_style": "Sapaan ramah menanyakan kabar singkat",
+        "pattern": "[halo|hai] selamat [siang|sore] {addr} apa kabar",
+        "example": "halo selamat sore mbak apa kabar",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_09",
+        "grammar_style": "Memanggil petugas di speaker drive-thru",
+        "pattern": "[permisi|halo] ada orang di sana {addr}",
+        "example": "halo ada orang di sana mas",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_10",
+        "grammar_style": "Sapaan kasual anak muda",
+        "pattern": "[hei|yo|haloo] {addr} mau numpang order {tail}",
+        "example": "haloo kak mau numpang order dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_11",
+        "grammar_style": "Tes suara sapaan awal di mikrofon",
+        "pattern": "halo tes [satu dua|suara] selamat [siang|malam] {addr}",
+        "example": "halo tes suara selamat siang mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_12",
+        "grammar_style": "Permisi sopan baru sampai di layar kios",
+        "pattern": "permisi {addr} [kami|kita] baru nyampe mau pesan",
+        "example": "permisi mas kami baru nyampe mau pesan",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_13",
+        "grammar_style": "Sapaan gabungan hai + salam waktu",
+        "pattern": "[hai|halo] [pagi|siang|malam] {addr} {tail}",
+        "example": "hai malam kak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_14",
+        "grammar_style": "Sapaan sopan menyapa asisten virtual",
+        "pattern": "halo asisten selamat [pagi|siang|sore] {tail}",
+        "example": "halo asisten selamat pagi ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "greeting_15",
+        "grammar_style": "Salam pembuka singkat minta izin bicara",
+        "pattern": "[permisi|misi] {addr} numpang tanya dan pesan {tail}",
+        "example": "misi mbak numpang tanya dan pesan ya",
+        "verified": false,
+        "review_note": ""
+      }
+    ],
+    "repeat": [
+      {
+        "structure_id": "repeat_01",
+        "grammar_style": "Permintaan langsung untuk mengulangi ucapan terakhir",
+        "pattern": "{polite} [ulangi|ulangin] lagi barusan ngomong apa {addr}",
+        "example": "tolong ulangi lagi barusan ngomong apa mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_02",
+        "grammar_style": "Keluhan suara asisten tidak terdengar jelas",
+        "pattern": "[maaf|sori] {addr} suaranya [nggak kedengeran|kurang jelas] {tail}",
+        "example": "maaf mas suaranya kurang jelas nih",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_03",
+        "grammar_style": "Pertanyaan singkat 'apa tadi / gimana tadi'",
+        "pattern": "[hah|maaf] [apa|gimana] tadi {addr} {tail}",
+        "example": "maaf gimana tadi mbak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_04",
+        "grammar_style": "Kalimat tanya sopan minta diulang sekali lagi",
+        "pattern": "bisa [diulang|diulangi] sekali lagi nggak {addr} {tail}",
+        "example": "bisa diulangi sekali lagi nggak kak dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_05",
+        "grammar_style": "Alasan suara speaker putus-putus / kresek",
+        "pattern": "suara speakernya [putus putus|kecil banget] tolong ulang {addr}",
+        "example": "suara speakernya putus putus tolong ulang mas",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_06",
+        "grammar_style": "Alasan asisten bicara terlalu cepat",
+        "pattern": "ngomongnya kecepetan {addr} boleh ulang pelan pelan {tail}",
+        "example": "ngomongnya kecepetan mbak boleh ulang pelan pelan dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_07",
+        "grammar_style": "Alasan bising di luar sehingga tidak sempat dengar",
+        "pattern": "tadi di luar berisik [aku|saya] nggak denger bisa ulang {addr}",
+        "example": "tadi di luar berisik aku nggak denger bisa ulang kak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_08",
+        "grammar_style": "Menanyakan ulang kalimat asisten barusan",
+        "pattern": "barusan [mbak|mas|kamu] bilang apa {tail}",
+        "example": "barusan mbak bilang apa ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_09",
+        "grammar_style": "Permintaan sebutkan ulang jawaban terakhir",
+        "pattern": "{polite} sebutin ulang yang barusan disampaikan {addr} {tail}",
+        "example": "tolong sebutin ulang yang barusan disampaikan mas ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_10",
+        "grammar_style": "Mengaku kurang menangkap maksud ucapan asisten",
+        "pattern": "[maaf|sori] kurang ketangkep tadi maksudnya gimana {addr}",
+        "example": "sori kurang ketangkep tadi maksudnya gimana mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_11",
+        "grammar_style": "Perintah singkat coba ulang lagi",
+        "pattern": "coba tolong [diulang|omongin] lagi dari tadi {addr} {tail}",
+        "example": "coba tolong diulang lagi dari tadi kak dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_12",
+        "grammar_style": "Pertanyaan klarifikasi pendengaran ('tadi nanya apa?')",
+        "pattern": "eh maaf barusan nanya apa {addr} kurang kedengeran",
+        "example": "eh maaf barusan nanya apa mas kurang kedengeran",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_13",
+        "grammar_style": "Keluhan volume audio pelan minta diulang",
+        "pattern": "audionya pelan banget boleh tolong ulangi {addr} {tail}",
+        "example": "audionya pelan banget boleh tolong ulangi mbak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_14",
+        "grammar_style": "Ekspresi lisan gagal dengar",
+        "pattern": "aduh nggak kedengeran jelas barusan gimana {addr}",
+        "example": "aduh nggak kedengeran jelas barusan gimana kak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "repeat_15",
+        "grammar_style": "Meminta pembacaan ulang respons terakhir sistem",
+        "pattern": "boleh bacain lagi kalimat terakhirnya {addr} {tail}",
+        "example": "boleh bacain lagi kalimat terakhirnya mas dong",
+        "verified": false,
+        "review_note": ""
+      }
+    ],
+    "other": [
+      {
+        "structure_id": "other_01",
+        "grammar_style": "Pertanyaan metode pembayaran digital (QRIS/e-wallet)",
+        "pattern": "di sini bisa bayar pakai [qris|gopay|ovo|kartu debit] nggak {addr}",
+        "example": "di sini bisa bayar pakai qris nggak mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_02",
+        "grammar_style": "Meminta waktu tunggu sebentar karena masih mikir/tanya teman",
+        "pattern": "[tunggu|bentar] dulu {addr} [aku|saya] masih nanya temen {tail}",
+        "example": "bentar dulu mas aku masih nanya temen ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_03",
+        "grammar_style": "Menanyakan lokasi fasilitas umum (toilet/parkir/mushola)",
+        "pattern": "{polite} kalau [toilet|parkiran|mushola] nya sebelah mana {addr}",
+        "example": "permisi kalau toilet nya sebelah mana mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_04",
+        "grammar_style": "Menanyakan jam operasional toko",
+        "pattern": "restorannya buka sampai jam berapa malam ini {addr}",
+        "example": "restorannya buka sampai jam berapa malam ini kak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_05",
+        "grammar_style": "Ucapan terima kasih umum tanpa konteks konfirmasi",
+        "pattern": "[makasih|terima kasih] banyak atas bantuannya {addr} {tail}",
+        "example": "terima kasih banyak atas bantuannya mbak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_06",
+        "grammar_style": "Menanyakan ketersediaan WiFi atau colokan listrik",
+        "pattern": "kalau makan di dalam ada [wifi|colokan listrik] nggak {addr}",
+        "example": "kalau makan di dalam ada wifi nggak mas",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_07",
+        "grammar_style": "Menanyakan jendela pengambilan pesanan drive-thru",
+        "pattern": "ambil makanannya nanti di loket jendela depan kan {addr}",
+        "example": "ambil makanannya nanti di loket jendela depan kan mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_08",
+        "grammar_style": "Pertanyaan tentang pembayaran uang tunai / kembalian",
+        "pattern": "kalau bayar pakai uang [tunai|cash] ada kembaliannya nggak {addr}",
+        "example": "kalau bayar pakai uang tunai ada kembaliannya nggak kak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_09",
+        "grammar_style": "Menanyakan estimasi waktu masak pesanan",
+        "pattern": "kira kira nunggu masaknya lama nggak sekitar berapa menit {addr}",
+        "example": "kira kira nunggu masaknya lama nggak sekitar berapa menit mas",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_10",
+        "grammar_style": "Permintaan kantong plastik / sedotan / tisu tambahan",
+        "pattern": "nanti tolong sekalian minta tambahan [tisu|sedotan|kantong] {addr} {tail}",
+        "example": "nanti tolong sekalian minta tambahan tisu mbak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_11",
+        "grammar_style": "Menanyakan sertifikasi halal restoran",
+        "pattern": "makanan di restoran ini udah bersertifikat halal semua kan {addr}",
+        "example": "makanan di restoran ini udah bersertifikat halal semua kan kak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_12",
+        "grammar_style": "Obrolan luar konteks cuaca / basa-basi",
+        "pattern": "hari ini di luar lagi [panas|hujan] banget {addr} {tail}",
+        "example": "hari ini di luar lagi panas banget mas ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_13",
+        "grammar_style": "Menanyakan apakah bisa dine-in atau khusus bungkus",
+        "pattern": "ini khusus bungkus bawa pulang atau boleh makan di tempat {addr}",
+        "example": "ini khusus bungkus bawa pulang atau boleh makan di tempat mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_14",
+        "grammar_style": "Meminta struk atau nota cetak untuk kantor",
+        "pattern": "nanti minta tolong dicetakin [struk|nota] pembayarannya {addr} {tail}",
+        "example": "nanti minta tolong dicetakin struk pembayarannya kak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "other_15",
+        "grammar_style": "Jeda berpikir singkat di depan mikrofon",
+        "pattern": "sebentar jangan ditutup dulu lagi lihat dompet {addr}",
+        "example": "sebentar jangan ditutup dulu lagi lihat dompet mas",
+        "verified": false,
+        "review_note": ""
+      }
+    ]
+  }
+}

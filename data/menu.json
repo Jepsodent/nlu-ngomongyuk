@@ -1,0 +1,96 @@
+{
+  "_comment": "Cermin tabel menu_items di Supabase. Jangan diubah manual.",
+  "items": [
+    {
+      "displayNumber": 1,
+      "name": "Ayam Crispy",
+      "category": "Makanan",
+      "priceRupiah": 18000,
+      "aliases": [
+        "crispy",
+        "krispi",
+        "ayam krispi",
+        "ayam goreng",
+        "ayam"
+      ],
+      "tags": [],
+      "variants": [
+        "pedas",
+        "original",
+        "extra saus",
+        "tanpa tulang"
+      ]
+    },
+    {
+      "displayNumber": 2,
+      "name": "Es Teh Manis",
+      "category": "Minuman",
+      "priceRupiah": 6000,
+      "aliases": [
+        "es teh",
+        "teh manis",
+        "ice tea",
+        "teh es",
+        "teh"
+      ],
+      "tags": [],
+      "variants": [
+        "tanpa es",
+        "less sugar",
+        "tanpa gula",
+        "hangat"
+      ]
+    },
+    {
+      "displayNumber": 7,
+      "name": "Paket Nasi Ayam",
+      "category": "Makanan",
+      "priceRupiah": 25000,
+      "aliases": [
+        "paket nasi",
+        "nasi ayam",
+        "paket ayam",
+        "paket"
+      ],
+      "tags": [],
+      "variants": [
+        "pedas",
+        "original"
+      ]
+    },
+    {
+      "displayNumber": 9,
+      "name": "Cheeseburger",
+      "category": "Makanan",
+      "priceRupiah": 28000,
+      "aliases": [
+        "burger keju",
+        "cheese burger",
+        "burger"
+      ],
+      "tags": [],
+      "variants": [
+        "tanpa acar",
+        "extra keju",
+        "tanpa saus"
+      ]
+    },
+    {
+      "displayNumber": 16,
+      "name": "Air Mineral",
+      "category": "Minuman",
+      "priceRupiah": 6000,
+      "aliases": [
+        "air",
+        "air putih",
+        "mineral",
+        "aqua"
+      ],
+      "tags": [],
+      "variants": [
+        "dingin",
+        "biasa"
+      ]
+    }
+  ]
+}

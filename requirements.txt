@@ -1,0 +1,7 @@
+transformers>=4.48
+numpy>=1.26
+scikit-learn>=1.5
+seqeval>=1.2.2
+matplotlib>=3.9
+tqdm>=4.66
+# tolong install torch sendiri ya -> pip install torch yg CUDA (kalo ada), sengaja ga dimasukin di requiremnets.txt

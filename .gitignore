@@ -1,0 +1,27 @@
+# Python & virtual environment
+.venv/
+**/.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Bobot model & export produksi (file besar >100 MB, ditolak GitHub)
+*.pt
+*.bin
+*.safetensors
+artifacts/
+runs/*/tokenizer/
+
+# Opsional: uncomment baris di bawah kalau hasil grafik/JSON di runs/ juga tidak mau di-commit
+# runs/
+
+# Opsional: uncomment kalau data/processed/ mau di-generate ulang di tiap device (tidak ikut di-push)
+# data/processed/
+
+# Environment, IDE, & OS
+.env
+.env.*
+.vscode/
+.DS_Store
+Thumbs.db

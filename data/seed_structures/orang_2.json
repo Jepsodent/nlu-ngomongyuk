@@ -1,0 +1,262 @@
+{
+  "panduan_review": {
+    "assignee": "Orang 2",
+    "intents_dipegang": ["update_quantity", "update_note"],
+    "total_structures": 30,
+    "konteks_aplikasi": "NgomongYuk — asisten pemesanan makanan/minuman drive-thru (5 menu aplikasi: Ayam Crispy, Es Teh Manis, Paket Nasi Ayam, Cheeseburger, Air Mineral).",
+    "apa_yang_perlu_dicek_manual": [
+      "1. Tugas krusial Orang 2: pastikan 'update_quantity' (mengubah JUMLAH porsi menu yang sudah dipesan, selalu ada slot {qty}) TIDAK RANCU dengan 'update_note' (mengubah VARIAN/CATATAN rasa menu yang sudah dipesan seperti pedas/tanpa es, selalu ada slot {variant}).",
+      "2. Pastikan juga 'update_quantity' terasa jelas bedanya dengan pesan menu baru ('add_order') — misalnya memakai konteks mengubah/mengganti/mengurangi/menambah porsi item yang sudah ada di keranjang.",
+      "3. Bebas perhalus kata bahasa Indonesianya supaya makin natural seperti ucapan lisan pelanggan (usahakan edit minimal 3-5 kalimat & catat di 'review_note' buat bukti laporan).",
+      "4. JANGAN ubah ejaan placeholder kurung kurawal: {menu}, {qty}, {variant}, {num}, {ref}, {polite}, {addr}, {tail}.",
+      "5. Catatan penting: {num} sudah berisi 'nomor ...' (misal 'nomor satu'), dan {ref} sudah berisi 'yang ...' (misal 'yang tadi' / 'pesanan pertama'). Jadi JANGAN tulis 'nomor {num}' atau 'yang {ref}'.",
+      "6. Kata dalam [pilihan1|pilihan2] adalah variasi sinonim kata biasa. Kalau sudah dicek & oke, ubah 'verified' jadi true."
+    ]
+  },
+  "intents": {
+    "update_quantity": [
+      {
+        "structure_id": "update_quantity_01",
+        "grammar_style": "Kalimat perintah aktif ubah jumlah menu",
+        "pattern": "{polite} [ubah|ganti] jumlah {menu} nya jadi {qty} {tail}",
+        "example": "tolong ubah jumlah ayam crispy nya jadi tiga ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_02",
+        "grammar_style": "Subjek menu di depan + kata kerja pasif jadi jumlah baru",
+        "pattern": "{menu} nya [diganti|diubah|dibikin] jadi {qty} [porsi|aja] {addr}",
+        "example": "cheeseburger nya diganti jadi dua aja mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_03",
+        "grammar_style": "Kata kerja 'jadiin' + angka di depan sebelum nama menu",
+        "pattern": "[jadiin|bikin] {qty} [porsi|aja] buat {menu} nya {addr} {tail}",
+        "example": "jadiin empat aja buat es teh manis nya mas dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_04",
+        "grammar_style": "Mengubah jumlah menggunakan rujukan konteks ({ref})",
+        "pattern": "{polite} {ref} [diubah|diganti] jadi {qty} [aja|porsi] {addr}",
+        "example": "tolong yang tadi diganti jadi tiga aja mas",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_05",
+        "grammar_style": "Mengurangi jumlah porsi menu spesifik",
+        "pattern": "[kurangi|kurangin|turunin] porsi {menu} nya jadi {qty} {tail}",
+        "example": "kurangin porsi paket nasi ayam nya jadi satu aja",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_06",
+        "grammar_style": "Menaikkan total porsi menu yang sudah dipesan menjadi X",
+        "pattern": "porsi {menu} nya [ditambah|dinaikin] jadi {qty} {addr} {tail}",
+        "example": "porsi ayam crispy nya ditambah jadi empat kak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_07",
+        "grammar_style": "Koreksi spontan membatasi jumlah pesanan",
+        "pattern": "[eh|maaf] {addr} {menu} nya cukup {qty} aja jangan kebanyakan {tail}",
+        "example": "maaf mbak es teh manis nya cukup dua aja jangan kebanyakan ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_08",
+        "grammar_style": "Mengubah jumlah berdasarkan Nomor Menu",
+        "pattern": "{polite} pesanan {num} [ubah|ganti] jumlahnya jadi {qty} {tail}",
+        "example": "tolong pesanan nomor satu ganti jumlahnya jadi tiga dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_09",
+        "grammar_style": "Menambah ekstra jumlah pada item rujukan yang sudah dipesan",
+        "pattern": "buat {ref} [tambahin|tambah] {qty} porsi lagi {addr} {tail}",
+        "example": "buat yang pertama tambahin satu porsi lagi mas ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_10",
+        "grammar_style": "Menambah ekstra jumlah untuk menu yang sudah ada di keranjang",
+        "pattern": "[tambah|tambahin] {qty} lagi untuk {menu} yang di keranjang {tail}",
+        "example": "tambah satu lagi untuk cheeseburger yang di keranjang ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_11",
+        "grammar_style": "Gaya ralat eksplisit jumlah item",
+        "pattern": "ralat {addr} {menu} nya [ambil|cuma] {qty} porsi aja {tail}",
+        "example": "ralat mbak cheeseburger nya cuma satu porsi aja deh",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_12",
+        "grammar_style": "Mengurangi item rujukan hingga tersisa X",
+        "pattern": "[kurangin|potong] jumlah {ref} biar sisa {qty} aja {tail}",
+        "example": "kurangin jumlah yang barusan biar sisa dua aja deh",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_13",
+        "grammar_style": "Kalimat tanya sopan meminta perubahan jumlah",
+        "pattern": "bisa [ganti|ubah] banyaknya {menu} jadi {qty} nggak {addr}",
+        "example": "bisa ganti banyaknya air mineral jadi tiga nggak kak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_14",
+        "grammar_style": "Fokus angka baru di depan untuk item rujukan",
+        "pattern": "cukup {qty} porsi aja buat {ref} {addr} {tail}",
+        "example": "cukup satu porsi aja buat pesanan terakhir mbak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_quantity_15",
+        "grammar_style": "Subjek Nomor Menu di depan diubah kuantitasnya",
+        "pattern": "jumlah {num} nya [jadiin|diubah jadi] {qty} aja {tail}",
+        "example": "jumlah nomor dua nya jadiin dua aja dong",
+        "verified": false,
+        "review_note": ""
+      }
+    ],
+    "update_note": [
+      {
+        "structure_id": "update_note_01",
+        "grammar_style": "Perintah aktif mengubah varian/rasa menu",
+        "pattern": "{polite} [ubah|ganti] {menu} nya jadi {variant} {addr} {tail}",
+        "example": "tolong ganti ayam crispy nya jadi original mbak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_02",
+        "grammar_style": "Preposisi 'untuk' + Menu di depan + dibikin varian",
+        "pattern": "untuk {menu} nya [dibikin|bikin|minta] yang {variant} {tail}",
+        "example": "untuk es teh manis nya dibikin yang tanpa es aja",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_03",
+        "grammar_style": "Mengubah varian item lewat rujukan konteks ({ref})",
+        "pattern": "{polite} {ref} [diganti|ubah] jadi {variant} {addr} {tail}",
+        "example": "tolong yang tadi diganti jadi pedas mas dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_04",
+        "grammar_style": "Eksplisit menyebut 'catatan' pada menu tertentu",
+        "pattern": "[kasih|tambahin] catatan di {menu} nya minta {variant} {addr}",
+        "example": "kasih catatan di cheeseburger nya minta tanpa saus kak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_05",
+        "grammar_style": "Susulan/koreksi spontan catatan menu yang barusan disebut",
+        "pattern": "[eh|maaf] {addr} {menu} yang tadi minta {variant} {tail}",
+        "example": "eh mbak es teh manis yang tadi minta less sugar ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_06",
+        "grammar_style": "Mengubah varian berdasarkan Nomor Menu",
+        "pattern": "buat {num} nya [tolong|minta] dibikin {variant} {addr} {tail}",
+        "example": "buat nomor satu nya minta dibikin pedas mas dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_07",
+        "grammar_style": "Subjek rujukan di depan langsung diikuti modifier",
+        "pattern": "{ref} [minta|dibuat] {variant} aja {addr} {tail}",
+        "example": "yang barusan minta tanpa es aja mas ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_08",
+        "grammar_style": "Kalimat tanya sopan meminta ganti varian",
+        "pattern": "bisa [ganti|tukar] varian {menu} nya ke {variant} nggak {addr}",
+        "example": "bisa ganti varian ayam crispy nya ke original nggak mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_09",
+        "grammar_style": "Ralat eksplisit pilihan rasa/varian",
+        "pattern": "ralat dikit {addr} {menu} nya pilih yang {variant} {tail}",
+        "example": "ralat dikit kak paket nasi ayam nya pilih yang pedas ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_10",
+        "grammar_style": "Inversi Varian disebut paling depan sebelum nama menu",
+        "pattern": "minta {variant} aja buat pesanan {menu} [saya|aku] {tail}",
+        "example": "minta dingin aja buat pesanan air mineral saya deh",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_11",
+        "grammar_style": "Mengubah catatan khusus pada item rujukan",
+        "pattern": "catatan buat {ref} [diganti|diubah] ke {variant} {addr}",
+        "example": "catatan buat item pertama diganti ke extra keju mbak",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_12",
+        "grammar_style": "Klausa relatif 'yang aku pesan tadi' diubah variannya",
+        "pattern": "{menu} yang [aku|saya] pesen tadi bikin {variant} {addr} {tail}",
+        "example": "es teh manis yang aku pesen tadi bikin hangat mbak ya",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_13",
+        "grammar_style": "Kalimat pasif varian Nomor Menu diganti",
+        "pattern": "{polite} varian {num} nya diganti jadi {variant} {addr}",
+        "example": "permisi varian nomor sembilan nya diganti jadi tanpa acar mas",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_14",
+        "grammar_style": "Konteks item di keranjang diubah pilihannya",
+        "pattern": "{menu} yang di keranjang [ubah|ganti] pilihannya jadi {variant} {tail}",
+        "example": "ayam crispy yang di keranjang ubah pilihannya jadi extra saus dong",
+        "verified": false,
+        "review_note": ""
+      },
+      {
+        "structure_id": "update_note_15",
+        "grammar_style": "Inversi pasif Varian di depan untuk item rujukan",
+        "pattern": "dibikin {variant} aja untuk {ref} {addr} {tail}",
+        "example": "dibikin less sugar aja untuk pesanan terakhir kak ya",
+        "verified": false,
+        "review_note": ""
+      }
+    ]
+  }
+}
