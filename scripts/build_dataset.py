@@ -104,12 +104,12 @@ QUANTITIES: tuple[str, ...] = (
 VARIANTS_GENERAL: tuple[str, ...] = (
     "pedas", "original", "tanpa es", "less sugar", "tanpa gula",
     "hangat", "dingin", "extra saus", "tanpa tulang", "extra keju",
-    "tanpa acar", "tanpa saus", "manis", "segar", "tidak pedas",
+    "tanpa acar", "tanpa saus", "manis", "segar", "seger", "tidak pedas",
 )
 
 # Khusus untuk intent 'recommendation' ("menu yang {variant} apa?")
 TASTE_VARIANTS: tuple[str, ...] = (
-    "manis", "pedas", "segar", "dingin", "hangat", "original",
+    "manis", "pedas", "segar", "seger", "dingin", "hangat", "original",
 )
 
 #untuk daftar menu/ rekomendasi (aman buat add order & query menu) intent

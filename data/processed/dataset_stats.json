@@ -1,0 +1,158 @@
+{
+  "counts": {
+    "train": 3320,
+    "val": 942,
+    "test": 1000,
+    "test_oov_menu": 72,
+    "test_slang": 150
+  },
+  "leakage_check": {
+    "structure_overlap_train_val": 0,
+    "structure_overlap_train_test": 0,
+    "structure_overlap_val_test": 0,
+    "text_overlap_train_val": 0,
+    "text_overlap_train_test": 0
+  },
+  "intent_distribution": {
+    "train": {
+      "update_note": 315,
+      "update_quantity": 315,
+      "remove_item": 315,
+      "add_order": 315,
+      "recommendation": 304,
+      "confirm_order": 285,
+      "query_menu": 277,
+      "order_summary": 271,
+      "cancel_order": 255,
+      "greeting": 229,
+      "other": 228,
+      "repeat": 211
+    },
+    "val": {
+      "cancel_order": 90,
+      "update_quantity": 90,
+      "confirm_order": 90,
+      "remove_item": 90,
+      "add_order": 90,
+      "update_note": 90,
+      "recommendation": 84,
+      "greeting": 76,
+      "other": 70,
+      "query_menu": 68,
+      "order_summary": 58,
+      "repeat": 46
+    },
+    "test": {
+      "query_menu": 90,
+      "update_quantity": 90,
+      "remove_item": 90,
+      "update_note": 90,
+      "add_order": 90,
+      "cancel_order": 90,
+      "greeting": 84,
+      "repeat": 84,
+      "order_summary": 76,
+      "other": 76,
+      "recommendation": 72,
+      "confirm_order": 68
+    },
+    "test_oov_menu": {
+      "query_menu": 24,
+      "add_order": 12,
+      "remove_item": 12,
+      "update_quantity": 12,
+      "update_note": 12
+    },
+    "test_slang": {
+      "cancel_order": 21,
+      "recommendation": 17,
+      "order_summary": 16,
+      "query_menu": 15,
+      "greeting": 14,
+      "update_quantity": 12,
+      "add_order": 12,
+      "other": 11,
+      "repeat": 10,
+      "confirm_order": 9,
+      "remove_item": 7,
+      "update_note": 6
+    }
+  },
+  "slot_distribution": {
+    "train": {
+      "menu": 1120,
+      "quantity": 665,
+      "variant": 455,
+      "menu_ref": 315,
+      "menu_number": 175
+    },
+    "val": {
+      "menu": 270,
+      "variant": 180,
+      "quantity": 150,
+      "menu_ref": 120,
+      "menu_number": 30
+    },
+    "test": {
+      "menu": 180,
+      "menu_number": 150,
+      "quantity": 150,
+      "variant": 150,
+      "menu_ref": 120
+    },
+    "test_oov_menu": {
+      "menu": 72,
+      "quantity": 24,
+      "variant": 12
+    },
+    "test_slang": {
+      "menu": 23,
+      "quantity": 18,
+      "menu_ref": 17,
+      "variant": 14,
+      "menu_number": 12
+    }
+  },
+  "labels": {
+    "intents": [
+      "greeting",
+      "query_menu",
+      "recommendation",
+      "add_order",
+      "remove_item",
+      "update_quantity",
+      "update_note",
+      "order_summary",
+      "confirm_order",
+      "cancel_order",
+      "repeat",
+      "other"
+    ],
+    "slot_types": [
+      "menu",
+      "quantity",
+      "variant",
+      "menu_number",
+      "menu_ref"
+    ],
+    "bio_tags": [
+      "O",
+      "B-menu",
+      "I-menu",
+      "B-quantity",
+      "I-quantity",
+      "B-variant",
+      "I-variant",
+      "B-menu_number",
+      "I-menu_number",
+      "B-menu_ref",
+      "I-menu_ref"
+    ]
+  },
+  "audit": {
+    "file_loaded": "structures.json",
+    "total_structures": 180,
+    "verified_structures": 180,
+    "structures_with_review_notes": 155
+  }
+}

@@ -18,33 +18,33 @@
       {
         "structure_id": "update_quantity_01",
         "grammar_style": "Kalimat perintah aktif ubah jumlah menu",
-        "pattern": "{polite} [ubah|ganti] jumlah {menu} nya jadi {qty} {tail}",
-        "example": "tolong ubah jumlah ayam crispy nya jadi tiga ya",
-        "verified": false,
-        "review_note": ""
+        "pattern": "{polite} [ubah|ganti] {menu} nya jadi {qty} aja {tail} {addr}",
+        "example": "tolong ubah ayam crispy nya jadi tiga aja ya kak",
+        "verified": true,
+        "review_note": "Menghapus kata 'jumlah' serta menambah 'aja' dan sapaan {addr} di akhir agar ucapan lisan terdengar lebih santai dan natural"
       },
       {
         "structure_id": "update_quantity_02",
         "grammar_style": "Subjek menu di depan + kata kerja pasif jadi jumlah baru",
         "pattern": "{menu} nya [diganti|diubah|dibikin] jadi {qty} [porsi|aja] {addr}",
         "example": "cheeseburger nya diganti jadi dua aja mbak",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
         "structure_id": "update_quantity_03",
         "grammar_style": "Kata kerja 'jadiin' + angka di depan sebelum nama menu",
-        "pattern": "[jadiin|bikin] {qty} [porsi|aja] buat {menu} nya {addr} {tail}",
+        "pattern": "[jadiin|bikin|dibikin|jadinya|ubah jadi|ganti jadi] {qty} [porsi|aja] buat {menu} nya {addr} {tail}",
         "example": "jadiin empat aja buat es teh manis nya mas dong",
-        "verified": false,
-        "review_note": ""
+        "verified": true,
+        "review_note": "Menambah variasi kata kerja perubahan jumlah (dibikin, jadinya, ubah jadi, ganti jadi) agar lebih kaya dan natural dalam ucapan lisan"
       },
       {
         "structure_id": "update_quantity_04",
         "grammar_style": "Mengubah jumlah menggunakan rujukan konteks ({ref})",
         "pattern": "{polite} {ref} [diubah|diganti] jadi {qty} [aja|porsi] {addr}",
         "example": "tolong yang tadi diganti jadi tiga aja mas",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -52,7 +52,7 @@
         "grammar_style": "Mengurangi jumlah porsi menu spesifik",
         "pattern": "[kurangi|kurangin|turunin] porsi {menu} nya jadi {qty} {tail}",
         "example": "kurangin porsi paket nasi ayam nya jadi satu aja",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -60,23 +60,23 @@
         "grammar_style": "Menaikkan total porsi menu yang sudah dipesan menjadi X",
         "pattern": "porsi {menu} nya [ditambah|dinaikin] jadi {qty} {addr} {tail}",
         "example": "porsi ayam crispy nya ditambah jadi empat kak ya",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
         "structure_id": "update_quantity_07",
         "grammar_style": "Koreksi spontan membatasi jumlah pesanan",
-        "pattern": "[eh|maaf] {addr} {menu} nya cukup {qty} aja jangan kebanyakan {tail}",
-        "example": "maaf mbak es teh manis nya cukup dua aja jangan kebanyakan ya",
-        "verified": false,
-        "review_note": ""
+        "pattern": "[eh|maaf] {addr} {menu} nya [jadinya|jadiin|bikin|dibikin|diubah jadi] {qty} aja jangan kebanyakan {tail}",
+        "example": "maaf mbak es teh manis nya jadinya dua aja jangan kebanyakan ya",
+        "verified": true,
+        "review_note": "Mengganti 'cukup' dengan variasi kata kerja 'jadinya|jadiin|bikin|dibikin|diubah jadi' agar nada koreksinya lebih santai dan bervariasi, seperti ucapan lisan pelanggan sehari-hari"
       },
       {
         "structure_id": "update_quantity_08",
         "grammar_style": "Mengubah jumlah berdasarkan Nomor Menu",
         "pattern": "{polite} pesanan {num} [ubah|ganti] jumlahnya jadi {qty} {tail}",
         "example": "tolong pesanan nomor satu ganti jumlahnya jadi tiga dong",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -84,23 +84,23 @@
         "grammar_style": "Menambah ekstra jumlah pada item rujukan yang sudah dipesan",
         "pattern": "buat {ref} [tambahin|tambah] {qty} porsi lagi {addr} {tail}",
         "example": "buat yang pertama tambahin satu porsi lagi mas ya",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
         "structure_id": "update_quantity_10",
         "grammar_style": "Menambah ekstra jumlah untuk menu yang sudah ada di keranjang",
-        "pattern": "[tambah|tambahin] {qty} lagi untuk {menu} yang di keranjang {tail}",
-        "example": "tambah satu lagi untuk cheeseburger yang di keranjang ya",
-        "verified": false,
-        "review_note": ""
+        "pattern": "[tambah|tambahin] {qty} lagi {menu} nya yang di keranjang {addr} {tail}",
+        "example": "tambah satu lagi cheeseburger nya yang di keranjang ya kak",
+        "verified": true,
+        "review_note": "Menghapus preposisi 'untuk' yang terlalu formal dan menambah sapaan {addr} di akhir agar kalimat terasa lebih santai dan dekat ke ucapan lisan pelanggan"
       },
       {
         "structure_id": "update_quantity_11",
         "grammar_style": "Gaya ralat eksplisit jumlah item",
         "pattern": "ralat {addr} {menu} nya [ambil|cuma] {qty} porsi aja {tail}",
         "example": "ralat mbak cheeseburger nya cuma satu porsi aja deh",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -108,7 +108,7 @@
         "grammar_style": "Mengurangi item rujukan hingga tersisa X",
         "pattern": "[kurangin|potong] jumlah {ref} biar sisa {qty} aja {tail}",
         "example": "kurangin jumlah yang barusan biar sisa dua aja deh",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -116,7 +116,7 @@
         "grammar_style": "Kalimat tanya sopan meminta perubahan jumlah",
         "pattern": "bisa [ganti|ubah] banyaknya {menu} jadi {qty} nggak {addr}",
         "example": "bisa ganti banyaknya air mineral jadi tiga nggak kak",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -124,7 +124,7 @@
         "grammar_style": "Fokus angka baru di depan untuk item rujukan",
         "pattern": "cukup {qty} porsi aja buat {ref} {addr} {tail}",
         "example": "cukup satu porsi aja buat pesanan terakhir mbak ya",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -132,7 +132,7 @@
         "grammar_style": "Subjek Nomor Menu di depan diubah kuantitasnya",
         "pattern": "jumlah {num} nya [jadiin|diubah jadi] {qty} aja {tail}",
         "example": "jumlah nomor dua nya jadiin dua aja dong",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       }
     ],
@@ -142,31 +142,31 @@
         "grammar_style": "Perintah aktif mengubah varian/rasa menu",
         "pattern": "{polite} [ubah|ganti] {menu} nya jadi {variant} {addr} {tail}",
         "example": "tolong ganti ayam crispy nya jadi original mbak ya",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
         "structure_id": "update_note_02",
         "grammar_style": "Preposisi 'untuk' + Menu di depan + dibikin varian",
-        "pattern": "untuk {menu} nya [dibikin|bikin|minta] yang {variant} {tail}",
-        "example": "untuk es teh manis nya dibikin yang tanpa es aja",
-        "verified": false,
-        "review_note": ""
+        "pattern": "untuk {menu} nya [dibikin|bikin|minta] yang {variant} {tail} {addr}",
+        "example": "untuk es teh manis nya dibikin yang tanpa es aja ya kak",
+        "verified": true,
+        "review_note": "Menambah penutup 'ya' ({tail}) dan sapaan {addr} di akhir kalimat agar permintaan terdengar lebih santai dan natural seperti ucapan lisan pelanggan"
       },
       {
         "structure_id": "update_note_03",
         "grammar_style": "Mengubah varian item lewat rujukan konteks ({ref})",
-        "pattern": "{polite} {ref} [diganti|ubah] jadi {variant} {addr} {tail}",
-        "example": "tolong yang tadi diganti jadi pedas mas dong",
-        "verified": false,
-        "review_note": ""
+        "pattern": "{polite} {ref} [diganti|ubah] jadi {variant} {tail} {addr}",
+        "example": "tolong yang tadi diganti jadi pedas dong mas",
+        "verified": true,
+        "review_note": "Menukar posisi {tail} ('dong') dan {addr} ('mas') agar sapaan jatuh di akhir kalimat; dalam ucapan lisan partikel 'dong' wajarnya berada sebelum sapaan, bukan di penutup"
       },
       {
         "structure_id": "update_note_04",
         "grammar_style": "Eksplisit menyebut 'catatan' pada menu tertentu",
         "pattern": "[kasih|tambahin] catatan di {menu} nya minta {variant} {addr}",
         "example": "kasih catatan di cheeseburger nya minta tanpa saus kak",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -174,55 +174,55 @@
         "grammar_style": "Susulan/koreksi spontan catatan menu yang barusan disebut",
         "pattern": "[eh|maaf] {addr} {menu} yang tadi minta {variant} {tail}",
         "example": "eh mbak es teh manis yang tadi minta less sugar ya",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
         "structure_id": "update_note_06",
         "grammar_style": "Mengubah varian berdasarkan Nomor Menu",
-        "pattern": "buat {num} nya [tolong|minta] dibikin {variant} {addr} {tail}",
-        "example": "buat nomor satu nya minta dibikin pedas mas dong",
-        "verified": false,
-        "review_note": ""
+        "pattern": "[buat|yang] {num} nya [tolong|minta|jadinya|jadiin] dibikin {variant} {tail} {addr}",
+        "example": "yang nomor satu nya tolong dibikin pedas dong mas",
+        "verified": true,
+        "review_note": "Menambah pilihan pembuka 'buat|yang', memperkaya variasi kata permintaan ('tolong|minta|jadinya|jadiin'), dan menukar posisi {tail} ('dong') dengan {addr} ('mas') agar sapaan jatuh di akhir kalimat sehingga terdengar lebih santai dan natural"
       },
       {
         "structure_id": "update_note_07",
         "grammar_style": "Subjek rujukan di depan langsung diikuti modifier",
         "pattern": "{ref} [minta|dibuat] {variant} aja {addr} {tail}",
         "example": "yang barusan minta tanpa es aja mas ya",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
         "structure_id": "update_note_08",
         "grammar_style": "Kalimat tanya sopan meminta ganti varian",
-        "pattern": "bisa [ganti|tukar] varian {menu} nya ke {variant} nggak {addr}",
-        "example": "bisa ganti varian ayam crispy nya ke original nggak mbak",
-        "verified": false,
-        "review_note": ""
+        "pattern": "bisa [ganti|tukar] {menu} nya ke {variant} nggak {addr}",
+        "example": "bisa ganti ayam crispy nya ke original nggak mbak",
+        "verified": true,
+        "review_note": "Menghapus kata 'varian' karena terdengar kaku/teknis; pelanggan jarang menyebutnya saat memesan lisan, sehingga kalimat jadi lebih natural"
       },
       {
         "structure_id": "update_note_09",
         "grammar_style": "Ralat eksplisit pilihan rasa/varian",
-        "pattern": "ralat dikit {addr} {menu} nya pilih yang {variant} {tail}",
-        "example": "ralat dikit kak paket nasi ayam nya pilih yang pedas ya",
-        "verified": false,
-        "review_note": ""
+        "pattern": "ralat dikit {addr} {menu} nya [jadinya|pilih|minta|tolong|jadiin] yang {variant} {tail} {addr}",
+        "example": "ralat dikit kak paket nasi ayam nya jadinya yang pedas ya kak",
+        "verified": true,
+        "review_note": "Mengganti kata kerja tunggal 'pilih' dengan variasi 'jadinya|pilih|minta|tolong|jadiin' agar lebih beragam dan natural, serta menambah sapaan {addr} di akhir kalimat supaya terdengar lebih santai"
       },
       {
         "structure_id": "update_note_10",
         "grammar_style": "Inversi Varian disebut paling depan sebelum nama menu",
-        "pattern": "minta {variant} aja buat pesanan {menu} [saya|aku] {tail}",
-        "example": "minta dingin aja buat pesanan air mineral saya deh",
-        "verified": false,
-        "review_note": ""
+        "pattern": "[minta|jadinya|tolong|jadiin|bikin] {variant} aja buat pesanan {menu} [saya|aku] {tail}",
+        "example": "jadinya dingin aja buat pesanan air mineral saya deh",
+        "verified": true,
+        "review_note": "Mengganti pembuka tunggal 'minta' dengan variasi 'minta|jadinya|tolong|jadiin|bikin' agar permintaan lebih beragam dan terdengar natural seperti ucapan lisan pelanggan"
       },
       {
         "structure_id": "update_note_11",
         "grammar_style": "Mengubah catatan khusus pada item rujukan",
         "pattern": "catatan buat {ref} [diganti|diubah] ke {variant} {addr}",
         "example": "catatan buat item pertama diganti ke extra keju mbak",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -230,7 +230,7 @@
         "grammar_style": "Klausa relatif 'yang aku pesan tadi' diubah variannya",
         "pattern": "{menu} yang [aku|saya] pesen tadi bikin {variant} {addr} {tail}",
         "example": "es teh manis yang aku pesen tadi bikin hangat mbak ya",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -238,7 +238,7 @@
         "grammar_style": "Kalimat pasif varian Nomor Menu diganti",
         "pattern": "{polite} varian {num} nya diganti jadi {variant} {addr}",
         "example": "permisi varian nomor sembilan nya diganti jadi tanpa acar mas",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -246,7 +246,7 @@
         "grammar_style": "Konteks item di keranjang diubah pilihannya",
         "pattern": "{menu} yang di keranjang [ubah|ganti] pilihannya jadi {variant} {tail}",
         "example": "ayam crispy yang di keranjang ubah pilihannya jadi extra saus dong",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       },
       {
@@ -254,7 +254,7 @@
         "grammar_style": "Inversi pasif Varian di depan untuk item rujukan",
         "pattern": "dibikin {variant} aja untuk {ref} {addr} {tail}",
         "example": "dibikin less sugar aja untuk pesanan terakhir kak ya",
-        "verified": false,
+        "verified": true,
         "review_note": ""
       }
     ]

@@ -1,0 +1,430 @@
+{
+  "panduan_review": {
+    "assignee": "Orang 4",
+    "intents_dipegang": ["query_menu", "recommendation", "confirm_order"],
+    "total_structures": 45,
+    "konteks_aplikasi": "NgomongYuk — asisten pemesanan makanan/minuman drive-thru (5 menu aplikasi: Ayam Crispy, Es Teh Manis, Paket Nasi Ayam, Cheeseburger, Air Mineral).",
+    "apa_yang_perlu_dicek_manual": [
+      "1. Pastikan batas antara 'query_menu' vs 'recommendation' SANGAT JELAS:",
+      "   - 'query_menu': nanya FAKTA katalog menu (daftar menu, harga 1 item, stok masih ada/habis, isi paket, nomor sekian itu menu apa).",
+      "   - 'recommendation': minta SARAN / REKOMENDASI asisten (menu paling laris, andalan, enak buat makan siang, atau rekomendasi berdasarkan selera rasa {variant} seperti 'yang manis apa?').",
+      "2. Pastikan 'confirm_order' berisi ucapan penutup saat pelanggan SELESAI memesan atau menyetujui ringkasan pesanan untuk dikirim ke dapur ('udah cukup itu aja', 'iya benar kirim sekarang').",
+      "3. Bebas perhalus kata bahasa Indonesianya supaya makin luwes seperti ucapan lisan pelanggan sehari-hari (usahakan edit minimal 3-5 kalimat & catat di 'review_note' buat laporan).",
+      "4. JANGAN ubah ejaan placeholder kurung kurawal: {menu}, {qty}, {variant}, {num}, {ref}, {polite}, {addr}, {tail}.",
+      "5. Catatan penting: {num} sudah berisi 'nomor ...' dan {ref} sudah berisi 'yang ...'. Jadi JANGAN tulis 'nomor {num}' atau 'yang {ref}'. Kalau sudah oke, ubah 'verified' jadi true."
+    ]
+  },
+  "intents": {
+    "query_menu": [
+      {
+        "structure_id": "query_menu_01",
+        "split": "train",
+        "grammar_style": "Pertanyaan umum daftar seluruh menu yang dijual",
+        "pattern": "di sini [ada|jual] pilihan menu apa aja {tail} {addr}",
+        "example": "di sini ada pilihan menu apa aja ya mbak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "query_menu_02",
+        "split": "train",
+        "grammar_style": "Pertanyaan langsung harga suatu menu spesifik",
+        "pattern": "[harga|harganya] {menu} berapaan {tail} {addr}",
+        "example": "harganya ayam crispy berapaan ya mas",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "query_menu_03",
+        "split": "train",
+        "grammar_style": "Subjek menu di depan + menanyakan ketersediaan stok",
+        "pattern": "kalau {menu} nya masih [ada|tersedia|ready] nggak {addr}",
+        "example": "kalau cheeseburger nya masih tersedia nggak kak",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "query_menu_04",
+        "split": "train",
+        "grammar_style": "Menanyakan nama item berdasarkan Nomor Menu di layar",
+        "pattern": "{polite} kalau {num} itu menu apa {tail} {addr}",
+        "example": "permisi kalau nomor satu itu menu apa ya mbak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "query_menu_05",
+        "split": "val",
+        "grammar_style": "Menanyakan daftar menu berdasarkan kategori makanan/minuman",
+        "pattern": "buat [minuman|makanan] di sini pilihannya ada apa aja {tail} {addr}",
+        "example": "buat minuman di sini pilihannya ada apa aja ya mas",
+        "verified": true,
+        "review_note": "Mengubah susunan awal kalimat menjadi 'buat [minuman|makanan]' dan membalik urutan akhir menjadi {tail} {addr}."
+      },
+      {
+        "structure_id": "query_menu_06",
+        "split": "train",
+        "grammar_style": "Inversi Menu + satuan porsi + tanya harga",
+        "pattern": "{menu} seporsinya kena berapa {addr}",
+        "example": "paket nasi ayam seporsinya kena berapa mbak",
+        "verified": true,
+        "review_note": "Memperhalus frasa 'satu porsinya kena berapa rupiah' menjadi 'seporsinya kena berapa' agar lebih santai."
+      },
+      {
+        "structure_id": "query_menu_07",
+        "split": "test",
+        "grammar_style": "Kata kerja 'masih ada' di depan untuk cek stok hari ini",
+        "pattern": "masih ada stok {menu} nggak hari ini {addr}",
+        "example": "masih ada stok es teh manis nggak hari ini kak",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "query_menu_08",
+        "split": "train",
+        "grammar_style": "Membandingkan perbedaan antara dua item menu",
+        "pattern": "bedanya {menu} sama {menu} itu apa {tail} {addr}",
+        "example": "bedanya ayam crispy sama paket nasi ayam itu apa ya mbak",
+        "verified": true,
+        "review_note": "Membalik susunan kalimat menjadi 'bedanya X sama Y' dan menyesuaikan urutan akhir menjadi {tail} {addr}."
+      },
+      {
+        "structure_id": "query_menu_09",
+        "split": "train",
+        "grammar_style": "Menanyakan harga item lewat rujukan konteks ({ref})",
+        "pattern": "kalau {ref} tadi harganya berapa {tail} {addr}",
+        "example": "kalau yang pertama tadi harganya berapa ya mas",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "query_menu_10",
+        "split": "val",
+        "grammar_style": "Permintaan sopan agar asisten membacakan daftar menu",
+        "pattern": "{polite} [sebutin|bacain] daftar menunya dulu {addr}",
+        "example": "tolong bacain daftar menunya dulu mbak",
+        "verified": true,
+        "review_note": "Menghapus kata 'boleh' setelah {polite} agar tidak terdengar kaku ('tolong boleh bacain')."
+      },
+      {
+        "structure_id": "query_menu_11",
+        "split": "train",
+        "grammar_style": "Pertanyaan alternatif apakah menu habis atau masih ada",
+        "pattern": "{menu} lagi [habis|kosong] atau masih ada {addr}",
+        "example": "air mineral lagi kosong atau masih ada mas",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "query_menu_12",
+        "split": "train",
+        "grammar_style": "Menanyakan harga berdasarkan Nomor Menu",
+        "pattern": "untuk {num} itu harganya berapaan {tail} {addr}",
+        "example": "untuk nomor dua itu harganya berapaan ya kak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "query_menu_13",
+        "split": "test",
+        "grammar_style": "Menanyakan pilihan rasa/varian yang tersedia pada menu",
+        "pattern": "kalau {menu} ada pilihan varian apa aja {tail} {addr}",
+        "example": "kalau ayam crispy ada pilihan varian apa aja ya mbak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "query_menu_14",
+        "split": "train",
+        "grammar_style": "Menanyakan rincian isi dari suatu menu/paket",
+        "pattern": "isi dari {menu} itu dapatnya apa aja {addr}",
+        "example": "isi dari paket nasi ayam itu dapatnya apa aja mas",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "query_menu_15",
+        "split": "train",
+        "grammar_style": "Menanyakan info promo yang sedang berlaku di katalog",
+        "pattern": "hari ini lagi ada menu [promo|spesial] apa aja {addr}",
+        "example": "hari ini lagi ada menu promo apa aja kak",
+        "verified": true,
+        "review_note": ""
+      }
+    ],
+    "recommendation": [
+      {
+        "structure_id": "recommendation_01",
+        "split": "train",
+        "grammar_style": "Meminta rekomendasi umum apa yang enak dipesan",
+        "pattern": "di sini enaknya [pesan|makan|nyobain] menu apa {tail} {addr}",
+        "example": "di sini enaknya pesan menu apa ya mbak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "recommendation_02",
+        "split": "train",
+        "grammar_style": "Menanyakan menu best-seller / paling laris",
+        "pattern": "menu yang paling [laris|favorit|laku] di sini apa {tail} {addr}",
+        "example": "menu yang paling laris di sini apa ya mas",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "recommendation_03",
+        "split": "train",
+        "grammar_style": "Permintaan langsung minta saran/rekomendasi kasir",
+        "pattern": "{polite} kasih [rekomendasi|saran] menu yang enak {tail} {addr}",
+        "example": "tolong kasih rekomendasi menu yang enak dong kak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "recommendation_04",
+        "split": "train",
+        "grammar_style": "Rekomendasi berdasarkan preferensi rasa ({variant}: manis/pedas/dingin)",
+        "pattern": "kalau yang {variant} kira kira ada rekomendasi apa {tail} {addr}",
+        "example": "kalau yang manis kira kira ada rekomendasi apa ya mbak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "recommendation_05",
+        "split": "val",
+        "grammar_style": "Pertanyaan pendek filter rasa seperti Demo ('yang manis apa?')",
+        "pattern": "menu yang {variant} [ada|enaknya] apa {tail} {addr}",
+        "example": "menu yang pedas enaknya apa ya mas",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "recommendation_06",
+        "split": "train",
+        "grammar_style": "Menanyakan menu andalan / signature restoran",
+        "pattern": "apa {tail} [menu andalan|signature menu] tempat ini {addr}",
+        "example": "apa sih menu andalan tempat ini mbak",
+        "verified": true,
+        "review_note": "Mengubah susunan kata tanya ke depan dan memindahkan {tail} setelah 'apa' agar lebih luwes."
+      },
+      {
+        "structure_id": "recommendation_07",
+        "split": "test",
+        "grammar_style": "Minta rekomendasi menu yang hemat/murah",
+        "pattern": "kalau mau yang [hemat|murah|ramah kantong] bagusnya pesan apa {addr}",
+        "example": "kalau mau yang hemat bagusnya pesan apa kak",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "recommendation_08",
+        "split": "train",
+        "grammar_style": "Minta rekomendasi menu yang mengenyangkan saat lapar",
+        "pattern": "lagi laper banget nih {addr} rekomen menu yang ngenyangin {tail}",
+        "example": "lagi laper banget nih mas rekomen menu yang ngenyangin dong",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "recommendation_09",
+        "split": "train",
+        "grammar_style": "Minta rekomendasi minuman penyegar tenggorokan",
+        "pattern": "minuman yang paling [seger|recommended] buat siang gini apa {addr}",
+        "example": "minuman yang paling seger buat siang gini apa mbak",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "recommendation_10",
+        "split": "val",
+        "grammar_style": "Mengaku bingung memilih lalu minta saran asisten",
+        "pattern": "[aku|saya] bingung mau pilih apa ada saran nggak {tail} {addr}",
+        "example": "aku bingung mau pilih apa ada saran nggak ya kak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "recommendation_11",
+        "split": "train",
+        "grammar_style": "Menanyakan kebiasaan pelanggan lain memesan apa",
+        "pattern": "biasanya orang orang ke sini paling sering beli apa {addr}",
+        "example": "biasanya orang orang ke sini paling sering beli apa mas",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "recommendation_12",
+        "split": "train",
+        "grammar_style": "Minta saran menu makan berdua/ramean",
+        "pattern": "buat makan [berdua|bareng temen] paling cocok pesan apa {tail} {addr}",
+        "example": "buat makan berdua paling cocok pesan apa ya mbak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "recommendation_13",
+        "split": "test",
+        "grammar_style": "Minta rekomendasi pendamping makan/minum",
+        "pattern": "ada saran [cemilan|makanan ringan] yang enak nggak {tail} {addr}",
+        "example": "ada saran makanan ringan yang enak nggak ya kak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "recommendation_14",
+        "split": "train",
+        "grammar_style": "Preferensi rasa menggunakan slot {variant} di tengah kalimat",
+        "pattern": "[saya|aku] lagi pengen sesuatu yang {variant} sarannya apa {addr}",
+        "example": "aku lagi pengen sesuatu yang dingin sarannya apa mbak",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "recommendation_15",
+        "split": "train",
+        "grammar_style": "Kalimat imperatif santai minta dipilihkan menu terbaik",
+        "pattern": "pilihin satu menu paling juara di sini {tail} {addr}",
+        "example": "pilihin satu menu paling juara di sini dong mas",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      }
+    ],
+    "confirm_order": [
+      {
+        "structure_id": "confirm_order_01",
+        "split": "train",
+        "grammar_style": "Afirmatif singkat + perintah kirim seperti Demo 1 ('iya kirim')",
+        "pattern": "[iya|ya|sip] [kirim|kirimin|proses] sekarang {tail} {addr}",
+        "example": "iya kirim sekarang ya mbak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "confirm_order_02",
+        "split": "train",
+        "grammar_style": "Menyatakan sudah selesai menambah item ('udah itu aja')",
+        "pattern": "[udah|sudah] [itu|segitu] aja pesanannya {tail} {addr}",
+        "example": "udah itu aja pesanannya ya mas",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "confirm_order_03",
+        "split": "train",
+        "grammar_style": "Membenarkan ringkasan pesanan sudah sesuai",
+        "pattern": "[iya|ya] udah [benar|betul|sesuai] semua pesanannya {addr}",
+        "example": "iya udah benar semua pesanannya mbak",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "confirm_order_04",
+        "split": "train",
+        "grammar_style": "Ungkapan cukup + lanjut ke pembayaran/dapur",
+        "pattern": "cukup segitu dulu lanjut [bayar|diproses] {tail} {addr}",
+        "example": "cukup segitu dulu lanjut diproses ya kak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "confirm_order_05",
+        "split": "val",
+        "grammar_style": "Kata 'fix' kasual tanda setuju order final",
+        "pattern": "[fix|oke fix] segitu aja nggak nambah lagi {tail} {addr}",
+        "example": "oke fix segitu aja nggak nambah lagi deh mas",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "confirm_order_06",
+        "split": "train",
+        "grammar_style": "Persetujuan singkat langsung lanjutkan",
+        "pattern": "[oke|baik|siap] langsung [lanjut|masukin|buatkan] aja {tail} {addr}",
+        "example": "oke langsung buatkan aja dong mbak",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "confirm_order_07",
+        "split": "test",
+        "grammar_style": "Menyatakan tidak ada tambahan menu lagi",
+        "pattern": "nggak ada tambahan lagi kok langsung [kirim|lanjut] aja {addr}",
+        "example": "nggak ada tambahan lagi kok langsung kirim aja kak",
+        "verified": true,
+        "review_note": "Memperhalus awal kalimat dengan menghapus 'udah' dan menambahkan partikel lisan 'kok' serta 'langsung'."
+      },
+      {
+        "structure_id": "confirm_order_08",
+        "split": "train",
+        "grammar_style": "Afirmatif pendek konfirmasi benar",
+        "pattern": "[iya|yap|betul] [udah pas|udah cocok] semuanya {tail} {addr}",
+        "example": "iya udah pas semuanya ya mas",
+        "verified": true,
+        "review_note": "Membalik urutan akhir menjadi {tail} {addr} agar lebih natural secara lisan."
+      },
+      {
+        "structure_id": "confirm_order_09",
+        "split": "train",
+        "grammar_style": "Perintah sopan meneruskan order ke dapur",
+        "pattern": "{polite} langsung [oper|lempar|kirim] ke dapur aja {tail} {addr}",
+        "example": "tolong langsung kirim ke dapur aja ya mbak",
+        "verified": true,
+        "review_note": "Mengganti kata baku 'teruskan/kirimkan' menjadi 'oper/lempar/kirim' dan membalik urutan akhir menjadi {tail} {addr}."
+      },
+      {
+        "structure_id": "confirm_order_10",
+        "split": "val",
+        "grammar_style": "Konfirmasi selesai memilih menu",
+        "pattern": "[beres|kelar] segitu aja semua pesanan [saya|aku] {tail} {addr}",
+        "example": "beres segitu aja semua pesanan saya ya mas",
+        "verified": true,
+        "review_note": "Mengubah 'selesai itu semua' menjadi '[beres|kelar] segitu aja' dan membalik urutan akhir menjadi {tail} {addr}."
+      },
+      {
+        "structure_id": "confirm_order_11",
+        "split": "train",
+        "grammar_style": "Persetujuan kasual 'sip lanjut checkout'",
+        "pattern": "[sip|mantap] udah lengkap lanjut [checkout|bayar] {addr}",
+        "example": "sip udah lengkap lanjut bayar kak",
+        "verified": true,
+        "review_note": ""
+      },
+      {
+        "structure_id": "confirm_order_12",
+        "split": "train",
+        "grammar_style": "Pernyataan setuju dengan daftar pesanan",
+        "pattern": "oke daftarnya udah bener langsung diproses aja {addr}",
+        "example": "oke daftarnya udah bener langsung diproses aja mbak",
+        "verified": true,
+        "review_note": "Mengubah kalimat formal 'setuju udah bener daftarnya silakan diproses' menjadi gaya lisan 'oke daftarnya udah bener langsung diproses aja'."
+      },
+      {
+        "structure_id": "confirm_order_13",
+        "split": "test",
+        "grammar_style": "Ungkapan pendek selesai ('cukup itu aja')",
+        "pattern": "[cukup|udah cukup] itu [aja|saja] {tail} {addr}",
+        "example": "udah cukup itu aja ya mas",
+        "verified": true,
+        "review_note": "Menambahkan variasi kasual 'aja' dan membalik urutan akhir menjadi {tail} {addr}."
+      },
+      {
+        "structure_id": "confirm_order_14",
+        "split": "train",
+        "grammar_style": "Konfirmasi afirmatif tunggal dengan sapaan",
+        "pattern": "[iya|ya betul] langsung dikirim aja pesanannya {tail} {addr}",
+        "example": "ya betul langsung dikirim aja pesanannya dong mbak",
+        "verified": true,
+        "review_note": "Mengubah 'silakan dikirim pesanannya' menjadi 'langsung dikirim aja pesanannya' dan membalik urutan akhir menjadi {tail} {addr}."
+      },
+      {
+        "structure_id": "confirm_order_15",
+        "split": "train",
+        "grammar_style": "Kalimat penutup order siap dibayar",
+        "pattern": "orderannya udah [final|fix] tinggal bayar aja {addr}",
+        "example": "orderannya udah final tinggal bayar aja kak",
+        "verified": true,
+        "review_note": ""
+      }
+    ]
+  }
+}
