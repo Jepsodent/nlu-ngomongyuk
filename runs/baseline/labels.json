@@ -1,0 +1,29 @@
+{
+  "intents": [
+    "greeting",
+    "query_menu",
+    "recommendation",
+    "add_order",
+    "remove_item",
+    "update_quantity",
+    "update_note",
+    "order_summary",
+    "confirm_order",
+    "cancel_order",
+    "repeat",
+    "other"
+  ],
+  "bio_tags": [
+    "O",
+    "B-menu",
+    "I-menu",
+    "B-quantity",
+    "I-quantity",
+    "B-variant",
+    "I-variant",
+    "B-menu_number",
+    "I-menu_number",
+    "B-menu_ref",
+    "I-menu_ref"
+  ]
+}

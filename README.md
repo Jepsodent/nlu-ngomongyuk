@@ -15,10 +15,10 @@ Arsitektur: **Shared IndoBERT Encoder** + `Intent Head` (`[CLS]` → 12 kelas) +
 | **`e2_high_lr`** | Full Fine-Tuning High LR | Dibuka semua | `5e-4` | `124,459,031` | Uji efek LR kebesaran (*gradient shock*) |
 
 **Konfigurasi Training Tetap (di semua run, tercatat untuk Bab 3 & 5):**
-- **Optimizer & Scheduler**: `AdamW` (`weight_decay = 0.01`) + Linear Schedule with `10%` Warmup (`warmup_ratio = 0.1`)
-- **Stabilitas & Regularisasi**: Gradient Clipping `max_grad_norm = 1.0`, `dropout = 0.1`, `--fp16` otomatis saat pakai GPU CUDA
-- **Loss Function**: `L_total = CrossEntropy(intent) + 1.0 * CrossEntropy(slot, ignore_index=-100)`
-- **Training Setup**: `epochs = 10`, `batch_size = 32` (`eval = 64`), `max_length = 64`, `seed = 42`
+- **Optimizer & Scheduler**: `AdamW` (`weight_decay = 0.1`) + Linear Schedule with `10%` Warmup (`warmup_ratio = 0.1`)
+- **Stabilitas & Regularisasi**: Gradient Clipping `max_grad_norm = 1.0`, `dropout = 0.3`, `label_smoothing = 0.1` (intent loss), `--fp16` otomatis saat pakai GPU CUDA
+- **Loss Function**: `L_total = CrossEntropy(intent, label_smoothing=0.1) + 1.0 * CrossEntropy(slot, ignore_index=-100)`
+- **Training Setup**: `epochs = 5`, `batch_size = 32` (`eval = 64`), `max_length = 64`, `seed = 42`
 - **Pemilihan Best Checkpoint**: disimpan otomatis berdasarkan `(val_exact_match, val_slot_f1, val_intent_accuracy)` tertinggi per run; `best_run` di `comparison.md` dipilih dari `(test_exact_match, test_slot_f1)` tertinggi.
 
 ---

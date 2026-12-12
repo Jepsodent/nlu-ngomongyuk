@@ -159,15 +159,16 @@ def main() -> None:
     p.add_argument("--data", type=Path, default=Path("data/processed"))
     p.add_argument("--output", type=Path, default=Path("runs"))
     p.add_argument("--freeze-encoder", action="store_true")
-    p.add_argument("--epochs", type=int, default=10)
+    p.add_argument("--epochs", type=int, default=5)
     p.add_argument("--batch-size", type=int, default=32)
     p.add_argument("--eval-batch-size", type=int, default=64)
     p.add_argument("--lr", type=float, default=3e-5)
-    p.add_argument("--weight-decay", type=float, default=0.01)
+    p.add_argument("--weight-decay", type=float, default=0.1)
     p.add_argument("--warmup-ratio", type=float, default=0.1)
     p.add_argument("--max-length", type=int, default=64)
     p.add_argument("--slot-loss-weight", type=float, default=1.0)
-    p.add_argument("--dropout", type=float, default=0.1)
+    p.add_argument("--label-smoothing", type=float, default=0.1)
+    p.add_argument("--dropout", type=float, default=0.3)
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--fp16", action="store_true")
     p.add_argument("--max-train-samples", type=int, default=None, help="uji cepat CPU")
@@ -212,6 +213,7 @@ def main() -> None:
         num_tags=labels.num_tags,
         dropout=args.dropout,
         slot_loss_weight=args.slot_loss_weight,
+        label_smoothing=args.label_smoothing,
         freeze_encoder=args.freeze_encoder,
     ).to(device)
 

@@ -87,7 +87,7 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Jalankan 3 skenario eksperimen & buat tabel perbandingan")
     p.add_argument("--data", type=Path, default=Path("data/processed"))
     p.add_argument("--output", type=Path, default=Path("runs"))
-    p.add_argument("--epochs", type=int, default=10)
+    p.add_argument("--epochs", type=int, default=5)
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--max-train-samples", type=int, default=None)
     p.add_argument("--skip-existing", action="store_true", help="lewati run yang sudah punya test_metrics.json")
@@ -130,10 +130,11 @@ def main() -> None:
         "best_run": best["run_name"],
         "shared_hyperparameters": {
             "optimizer": "AdamW",
-            "weight_decay": 0.01,
+            "weight_decay": 0.1,
             "lr_scheduler": "linear_with_warmup (10%)",
             "max_grad_norm": 1.0,
-            "dropout": 0.1,
+            "dropout": 0.3,
+            "label_smoothing": 0.1,
             "batch_size": 32,
             "eval_batch_size": 64,
             "max_length": 64,

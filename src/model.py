@@ -28,8 +28,9 @@ class JointIndoBERT(nn.Module):
         model_name: str = BASE_MODEL_NAME,
         num_intents: int = 12,
         num_tags: int = 11,
-        dropout: float = 0.1,
+        dropout: float = 0.3,
         slot_loss_weight: float = 1.0,
+        label_smoothing: float = 0.1,
         freeze_encoder: bool = False,
     ) -> None:
         super().__init__()
@@ -43,7 +44,7 @@ class JointIndoBERT(nn.Module):
         self.slot_head = nn.Linear(hidden, num_tags)
         self.slot_loss_weight = slot_loss_weight
 
-        self._intent_loss_fn = nn.CrossEntropyLoss()
+        self._intent_loss_fn = nn.CrossEntropyLoss(label_smoothing=label_smoothing)
         self._slot_loss_fn = nn.CrossEntropyLoss(ignore_index=IGNORE_INDEX)
 
         if freeze_encoder:

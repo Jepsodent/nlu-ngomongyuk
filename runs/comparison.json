@@ -1,0 +1,95 @@
+{
+  "best_run": "e1_finetune",
+  "shared_hyperparameters": {
+    "optimizer": "AdamW",
+    "weight_decay": 0.1,
+    "lr_scheduler": "linear_with_warmup (10%)",
+    "max_grad_norm": 1.0,
+    "dropout": 0.3,
+    "label_smoothing": 0.1,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "max_length": 64,
+    "epochs": 5,
+    "slot_loss_weight": 1.0,
+    "seed": 42,
+    "best_checkpoint_criterion": "(val_exact_match, val_slot_f1, val_intent_accuracy)"
+  },
+  "runs": [
+    {
+      "run_name": "baseline",
+      "label": "Baseline (Frozen Encoder)",
+      "lr": "1e-3",
+      "freeze_encoder": true,
+      "total_params": 124459031,
+      "trainable_params": 17687,
+      "model_size_mb": 474.8,
+      "peak_vram_mb": null,
+      "train_seconds": 257.8,
+      "best_epoch": 5,
+      "latency_ms": {
+        "mean": 26.06,
+        "p50": 24.36,
+        "p95": 36.45
+      },
+      "test_intent_acc": 0.759,
+      "test_macro_f1": 0.7593,
+      "test_slot_f1": 0.9278,
+      "test_exact_match": 0.699,
+      "oov_slot_f1": 0.7511,
+      "oov_exact_match": 0.4306,
+      "slang_intent_acc": 0.7133,
+      "slang_exact_match": 0.6533
+    },
+    {
+      "run_name": "e1_finetune",
+      "label": "Eksperimen 1 (Full Fine-Tuning)",
+      "lr": "3e-5",
+      "freeze_encoder": false,
+      "total_params": 124459031,
+      "trainable_params": 124459031,
+      "model_size_mb": 474.8,
+      "peak_vram_mb": null,
+      "train_seconds": 623.4,
+      "best_epoch": 1,
+      "latency_ms": {
+        "mean": 20.43,
+        "p50": 19.96,
+        "p95": 23.98
+      },
+      "test_intent_acc": 0.914,
+      "test_macro_f1": 0.914,
+      "test_slot_f1": 0.9564,
+      "test_exact_match": 0.856,
+      "oov_slot_f1": 0.6337,
+      "oov_exact_match": 0.4861,
+      "slang_intent_acc": 0.86,
+      "slang_exact_match": 0.7733
+    },
+    {
+      "run_name": "e2_high_lr",
+      "label": "Eksperimen 2 (Full Fine-Tuning High LR)",
+      "lr": "5e-4",
+      "freeze_encoder": false,
+      "total_params": 124459031,
+      "trainable_params": 124459031,
+      "model_size_mb": 474.8,
+      "peak_vram_mb": null,
+      "train_seconds": 496.9,
+      "best_epoch": 5,
+      "latency_ms": {
+        "mean": 20.28,
+        "p50": 19.85,
+        "p95": 22.96
+      },
+      "test_intent_acc": 0.798,
+      "test_macro_f1": 0.77,
+      "test_slot_f1": 0.9407,
+      "test_exact_match": 0.743,
+      "oov_slot_f1": 0.7048,
+      "oov_exact_match": 0.5,
+      "slang_intent_acc": 0.68,
+      "slang_exact_match": 0.6067
+    }
+  ]
+}
