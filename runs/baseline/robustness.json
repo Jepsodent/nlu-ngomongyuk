@@ -1,14 +1,14 @@
 {
   "test_oov_menu": {
     "n": 72,
-    "intent_accuracy": 0.6667,
-    "intent_macro_precision": 0.5325,
-    "intent_macro_recall": 0.6,
-    "intent_macro_f1": 0.5589,
-    "slot_precision": 0.7636,
-    "slot_recall": 0.7778,
-    "slot_f1": 0.7706,
-    "exact_match": 0.4306,
+    "intent_accuracy": 0.8056,
+    "intent_macro_precision": 0.8192,
+    "intent_macro_recall": 0.7667,
+    "intent_macro_f1": 0.7647,
+    "slot_precision": 0.7798,
+    "slot_recall": 0.787,
+    "slot_f1": 0.7834,
+    "exact_match": 0.4861,
     "intent_per_class": {
       "greeting": {
         "precision": 0.0,
@@ -35,21 +35,21 @@
         "support": 12
       },
       "remove_item": {
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
+        "precision": 1.0,
+        "recall": 0.4167,
+        "f1": 0.5882,
         "support": 12
       },
       "update_quantity": {
-        "precision": 0.35,
-        "recall": 0.5833,
-        "f1": 0.4375,
+        "precision": 0.5625,
+        "recall": 0.75,
+        "f1": 0.6429,
         "support": 12
       },
       "update_note": {
-        "precision": 0.3125,
-        "recall": 0.4167,
-        "f1": 0.3571,
+        "precision": 0.5333,
+        "recall": 0.6667,
+        "f1": 0.5926,
         "support": 12
       },
       "order_summary": {
@@ -85,9 +85,9 @@
     },
     "slot_per_type": {
       "menu": {
-        "precision": 0.7742,
-        "recall": 0.6667,
-        "f1": 0.7164,
+        "precision": 0.8033,
+        "recall": 0.6806,
+        "f1": 0.7368,
         "support": 72
       },
       "menu_ref": {
@@ -113,35 +113,35 @@
       {
         "gold": "update_note",
         "pred": "update_quantity",
-        "count": 7
+        "count": 4
+      },
+      {
+        "gold": "remove_item",
+        "pred": "update_note",
+        "count": 4
       },
       {
         "gold": "remove_item",
         "pred": "update_quantity",
-        "count": 6
-      },
-      {
-        "gold": "remove_item",
-        "pred": "update_note",
-        "count": 6
+        "count": 3
       },
       {
         "gold": "update_quantity",
         "pred": "update_note",
-        "count": 5
+        "count": 3
       }
     ]
   },
   "test_slang": {
     "n": 150,
-    "intent_accuracy": 0.7,
-    "intent_macro_precision": 0.7223,
-    "intent_macro_recall": 0.7135,
-    "intent_macro_f1": 0.6747,
+    "intent_accuracy": 0.72,
+    "intent_macro_precision": 0.7441,
+    "intent_macro_recall": 0.7314,
+    "intent_macro_f1": 0.7013,
     "slot_precision": 0.9,
     "slot_recall": 0.8571,
     "slot_f1": 0.878,
-    "exact_match": 0.64,
+    "exact_match": 0.6533,
     "intent_per_class": {
       "greeting": {
         "precision": 1.0,
@@ -163,32 +163,32 @@
       },
       "add_order": {
         "precision": 1.0,
-        "recall": 0.3333,
-        "f1": 0.5,
+        "recall": 0.4167,
+        "f1": 0.5882,
         "support": 12
       },
       "remove_item": {
-        "precision": 0.3333,
+        "precision": 0.3125,
         "recall": 0.7143,
-        "f1": 0.4545,
+        "f1": 0.4348,
         "support": 7
       },
       "update_quantity": {
-        "precision": 0.5455,
-        "recall": 0.5,
-        "f1": 0.5217,
+        "precision": 0.6364,
+        "recall": 0.5833,
+        "f1": 0.6087,
         "support": 12
       },
       "update_note": {
-        "precision": 0.4,
+        "precision": 0.5,
         "recall": 0.6667,
-        "f1": 0.5,
+        "f1": 0.5714,
         "support": 6
       },
       "order_summary": {
-        "precision": 0.6957,
+        "precision": 0.64,
         "recall": 1.0,
-        "f1": 0.8205,
+        "f1": 0.7805,
         "support": 16
       },
       "confirm_order": {
@@ -198,21 +198,21 @@
         "support": 9
       },
       "cancel_order": {
-        "precision": 0.8333,
-        "recall": 0.2381,
-        "f1": 0.3704,
+        "precision": 0.8571,
+        "recall": 0.2857,
+        "f1": 0.4286,
         "support": 21
       },
       "repeat": {
-        "precision": 0.7692,
+        "precision": 0.8333,
         "recall": 1.0,
-        "f1": 0.8696,
+        "f1": 0.9091,
         "support": 10
       },
       "other": {
-        "precision": 0.3571,
+        "precision": 0.4167,
         "recall": 0.4545,
-        "f1": 0.4,
+        "f1": 0.4348,
         "support": 11
       }
     },
@@ -250,23 +250,18 @@
     },
     "top_intent_confusions": [
       {
-        "gold": "update_quantity",
-        "pred": "update_note",
-        "count": 6
-      },
-      {
         "gold": "cancel_order",
         "pred": "remove_item",
-        "count": 6
-      },
-      {
-        "gold": "cancel_order",
-        "pred": "other",
-        "count": 5
+        "count": 7
       },
       {
         "gold": "greeting",
         "pred": "other",
+        "count": 4
+      },
+      {
+        "gold": "update_quantity",
+        "pred": "update_note",
         "count": 4
       },
       {
@@ -281,17 +276,22 @@
       },
       {
         "gold": "cancel_order",
-        "pred": "repeat",
-        "count": 3
-      },
-      {
-        "gold": "add_order",
-        "pred": "order_summary",
+        "pred": "other",
         "count": 3
       },
       {
         "gold": "update_note",
         "pred": "update_quantity",
+        "count": 2
+      },
+      {
+        "gold": "cancel_order",
+        "pred": "repeat",
+        "count": 2
+      },
+      {
+        "gold": "add_order",
+        "pred": "order_summary",
         "count": 2
       },
       {

@@ -8,7 +8,7 @@
     "data": "data\\processed",
     "output": "runs",
     "freeze_encoder": "False",
-    "epochs": "5",
+    "epochs": "10",
     "batch_size": "32",
     "eval_batch_size": "64",
     "lr": "3e-05",
@@ -32,24 +32,24 @@
   },
   "model_size_mb": 474.8,
   "peak_vram_mb": 2388.5,
-  "train_seconds": 80.8,
+  "train_seconds": 170.8,
   "best_epoch": 4,
-  "best_val_exact_match": 0.8397,
+  "best_val_exact_match": 0.8163,
   "latency_ms": {
-    "mean": 10.69,
-    "p50": 9.38,
-    "p95": 15.4
+    "mean": 11.41,
+    "p50": 9.96,
+    "p95": 15.48
   },
   "metrics": {
     "n": 1000,
-    "intent_accuracy": 0.846,
-    "intent_macro_precision": 0.8788,
-    "intent_macro_recall": 0.8486,
-    "intent_macro_f1": 0.8319,
-    "slot_precision": 0.9454,
-    "slot_recall": 0.9933,
-    "slot_f1": 0.9688,
-    "exact_match": 0.803,
+    "intent_accuracy": 0.859,
+    "intent_macro_precision": 0.886,
+    "intent_macro_recall": 0.8607,
+    "intent_macro_f1": 0.8496,
+    "slot_precision": 0.9378,
+    "slot_recall": 0.9853,
+    "slot_f1": 0.961,
+    "exact_match": 0.81,
     "intent_per_class": {
       "greeting": {
         "precision": 1.0,
@@ -76,9 +76,9 @@
         "support": 90
       },
       "remove_item": {
-        "precision": 0.6383,
+        "precision": 0.6522,
         "recall": 1.0,
-        "f1": 0.7792,
+        "f1": 0.7895,
         "support": 90
       },
       "update_quantity": {
@@ -107,14 +107,14 @@
       },
       "cancel_order": {
         "precision": 1.0,
-        "recall": 0.2889,
-        "f1": 0.4483,
+        "recall": 0.4333,
+        "f1": 0.6047,
         "support": 90
       },
       "repeat": {
-        "precision": 0.7434,
+        "precision": 0.8155,
         "recall": 1.0,
-        "f1": 0.8528,
+        "f1": 0.8984,
         "support": 84
       },
       "other": {
@@ -126,9 +126,9 @@
     },
     "slot_per_type": {
       "menu": {
-        "precision": 0.973,
+        "precision": 0.9424,
         "recall": 1.0,
-        "f1": 0.9863,
+        "f1": 0.9704,
         "support": 180
       },
       "menu_number": {
@@ -150,9 +150,9 @@
         "support": 150
       },
       "variant": {
-        "precision": 0.9477,
-        "recall": 0.9667,
-        "f1": 0.9571,
+        "precision": 0.9456,
+        "recall": 0.9267,
+        "f1": 0.936,
         "support": 150
       }
     },
@@ -170,12 +170,12 @@
       {
         "gold": "cancel_order",
         "pred": "repeat",
-        "count": 29
+        "count": 19
       },
       {
         "gold": "cancel_order",
         "pred": "remove_item",
-        "count": 21
+        "count": 18
       },
       {
         "gold": "other",

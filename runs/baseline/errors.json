@@ -6,7 +6,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.4961,
+      "intent_confidence": 0.4314,
       "tokens": [
         "paket",
         "ayam",
@@ -50,7 +50,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.5848,
+      "intent_confidence": 0.6371,
       "tokens": [
         "mie",
         "ayam",
@@ -94,7 +94,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.9269,
+      "intent_confidence": 0.9332,
       "tokens": [
         "menu",
         "yang",
@@ -137,8 +137,8 @@
       "structure_id": "update_quantity_13",
       "error_type": "intent",
       "true_intent": "update_quantity",
-      "pred_intent": "query_menu",
-      "intent_confidence": 0.213,
+      "pred_intent": "order_summary",
+      "intent_confidence": 0.1939,
       "tokens": [
         "bisa",
         "ubah",
@@ -176,7 +176,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "other",
-      "intent_confidence": 0.3221,
+      "intent_confidence": 0.3393,
       "tokens": [
         "kayaknya",
         "saya",
@@ -217,7 +217,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.3636,
+      "intent_confidence": 0.3942,
       "tokens": [
         "kayaknya",
         "aku",
@@ -254,8 +254,8 @@
       "structure_id": "add_order_12",
       "error_type": "intent",
       "true_intent": "add_order",
-      "pred_intent": "order_summary",
-      "intent_confidence": 0.294,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3959,
       "tokens": [
         "bisa",
         "ambilin",
@@ -287,7 +287,7 @@
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.9086,
+      "intent_confidence": 0.9295,
       "tokens": [
         "permisi",
         "ada",
@@ -324,8 +324,8 @@
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "other",
-      "intent_confidence": 0.3259,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3335,
       "tokens": [
         "kayaknya",
         "aku",
@@ -358,56 +358,12 @@
       ]
     },
     {
-      "text": "untuk nomer 13 nya nggak usah dimasukin ke orderan deh",
-      "structure_id": "remove_item_11",
-      "error_type": "intent",
-      "true_intent": "remove_item",
-      "pred_intent": "cancel_order",
-      "intent_confidence": 0.3164,
-      "tokens": [
-        "untuk",
-        "nomer",
-        "13",
-        "nya",
-        "nggak",
-        "usah",
-        "dimasukin",
-        "ke",
-        "orderan",
-        "deh"
-      ],
-      "true_tags": [
-        "O",
-        "B-menu_number",
-        "I-menu_number",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "B-menu_number",
-        "I-menu_number",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "menu yang paling manis buat siang gini apa aja",
       "structure_id": "recommendation_09",
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.7995,
+      "intent_confidence": 0.7732,
       "tokens": [
         "menu",
         "yang",
@@ -447,8 +403,8 @@
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "other",
-      "intent_confidence": 0.2881,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.2533,
       "tokens": [
         "kayaknya",
         "saya",
@@ -492,7 +448,7 @@
       "error_type": "both",
       "true_intent": "remove_item",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4247,
+      "intent_confidence": 0.4481,
       "tokens": [
         "yang",
         "lain",
@@ -533,7 +489,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "other",
-      "intent_confidence": 0.3228,
+      "intent_confidence": 0.2575,
       "tokens": [
         "kayaknya",
         "aku",
@@ -577,7 +533,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.297,
+      "intent_confidence": 0.3238,
       "tokens": [
         "keranjang",
         "pesanannya",
@@ -609,7 +565,7 @@
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.3715,
+      "intent_confidence": 0.3976,
       "tokens": [
         "nanti",
         "minta",
@@ -639,56 +595,12 @@
       ]
     },
     {
-      "text": "cheeseburger yang di keranjang ganti pilihannya jadi extra saus deh",
-      "structure_id": "update_note_14",
-      "error_type": "intent",
-      "true_intent": "update_note",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.4447,
-      "tokens": [
-        "cheeseburger",
-        "yang",
-        "di",
-        "keranjang",
-        "ganti",
-        "pilihannya",
-        "jadi",
-        "extra",
-        "saus",
-        "deh"
-      ],
-      "true_tags": [
-        "B-menu",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "B-variant",
-        "I-variant",
-        "O"
-      ],
-      "pred_tags": [
-        "B-menu",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "B-variant",
-        "I-variant",
-        "O"
-      ]
-    },
-    {
       "text": "bisa pesenin yang terakhir nggak",
       "structure_id": "add_order_12",
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.5584,
+      "intent_confidence": 0.4787,
       "tokens": [
         "bisa",
         "pesenin",
@@ -717,7 +629,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.6505,
+      "intent_confidence": 0.7162,
       "tokens": [
         "kalau",
         "mau",
@@ -758,7 +670,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.8724,
+      "intent_confidence": 0.8591,
       "tokens": [
         "menu",
         "yang",
@@ -802,7 +714,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.8829,
+      "intent_confidence": 0.8887,
       "tokens": [
         "menu",
         "yang",
@@ -846,7 +758,7 @@
       "error_type": "slot",
       "true_intent": "add_order",
       "pred_intent": "add_order",
-      "intent_confidence": 0.9505,
+      "intent_confidence": 0.9688,
       "tokens": [
         "sekalian",
         "plus",
@@ -875,7 +787,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.2762,
+      "intent_confidence": 0.2643,
       "tokens": [
         "bisa",
         "pesenin",
@@ -907,7 +819,7 @@
       "error_type": "intent",
       "true_intent": "confirm_order",
       "pred_intent": "add_order",
-      "intent_confidence": 0.4444,
+      "intent_confidence": 0.5205,
       "tokens": [
         "cukup",
         "itu",
@@ -930,7 +842,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.2826,
+      "intent_confidence": 0.3498,
       "tokens": [
         "bisa",
         "ambilin",
@@ -962,7 +874,7 @@
       "error_type": "both",
       "true_intent": "add_order",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4047,
+      "intent_confidence": 0.3823,
       "tokens": [
         "masukin",
         "no",
@@ -1000,7 +912,7 @@
       "error_type": "slot",
       "true_intent": "remove_item",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.259,
+      "intent_confidence": 0.3837,
       "tokens": [
         "yang",
         "lain",
@@ -1040,8 +952,8 @@
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "repeat",
-      "intent_confidence": 0.3195,
+      "pred_intent": "other",
+      "intent_confidence": 0.2725,
       "tokens": [
         "kayaknya",
         "aku",
@@ -1079,10 +991,10 @@
     {
       "text": "yang lain tetep lanjut tapi air putih nya jangan kak",
       "structure_id": "remove_item_12",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "remove_item",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.3179,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.2975,
       "tokens": [
         "yang",
         "lain",
@@ -1121,94 +1033,12 @@
       ]
     },
     {
-      "text": "salah semua tadi kak kosongkan keranjangnya dari awal deh",
-      "structure_id": "cancel_order_12",
-      "error_type": "intent",
-      "true_intent": "cancel_order",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.3229,
-      "tokens": [
-        "salah",
-        "semua",
-        "tadi",
-        "kak",
-        "kosongkan",
-        "keranjangnya",
-        "dari",
-        "awal",
-        "deh"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
-      "text": "kalau bayar pakai uang tunai ada kembaliannya nggak kak",
-      "structure_id": "other_08",
-      "error_type": "intent",
-      "true_intent": "other",
-      "pred_intent": "query_menu",
-      "intent_confidence": 0.4863,
-      "tokens": [
-        "kalau",
-        "bayar",
-        "pakai",
-        "uang",
-        "tunai",
-        "ada",
-        "kembaliannya",
-        "nggak",
-        "kak"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "kayaknya saya batal beli apa apa dulu mas",
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.1991,
+      "intent_confidence": 0.2675,
       "tokens": [
         "kayaknya",
         "saya",
@@ -1246,7 +1076,7 @@
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.4372,
+      "intent_confidence": 0.4633,
       "tokens": [
         "nanti",
         "minta",
@@ -1281,7 +1111,7 @@
       "error_type": "slot",
       "true_intent": "add_order",
       "pred_intent": "add_order",
-      "intent_confidence": 0.4389,
+      "intent_confidence": 0.4947,
       "tokens": [
         "masukin",
         "nomor",
@@ -1316,7 +1146,7 @@
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.7958,
+      "intent_confidence": 0.8082,
       "tokens": [
         "halo",
         "ada",
@@ -1354,7 +1184,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.3417,
+      "intent_confidence": 0.452,
       "tokens": [
         "bisa",
         "ambilin",
@@ -1385,8 +1215,8 @@
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "other",
-      "intent_confidence": 0.3214,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3532,
       "tokens": [
         "kayaknya",
         "aku",
@@ -1427,7 +1257,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.2351,
+      "intent_confidence": 0.3641,
       "tokens": [
         "bisa",
         "ambilin",
@@ -1459,7 +1289,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.7541,
+      "intent_confidence": 0.6973,
       "tokens": [
         "menu",
         "yang",
@@ -1488,7 +1318,7 @@
         "O",
         "O",
         "O",
-        "O",
+        "I-variant",
         "O",
         "O",
         "O",
@@ -1503,7 +1333,7 @@
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.8285,
+      "intent_confidence": 0.7951,
       "tokens": [
         "halo",
         "ada",
@@ -1541,7 +1371,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.8691,
+      "intent_confidence": 0.8588,
       "tokens": [
         "menu",
         "yang",
@@ -1580,50 +1410,12 @@
       ]
     },
     {
-      "text": "nanti minta tolong dicetakin nota pembayarannya deh kak",
-      "structure_id": "other_14",
-      "error_type": "intent",
-      "true_intent": "other",
-      "pred_intent": "order_summary",
-      "intent_confidence": 0.2318,
-      "tokens": [
-        "nanti",
-        "minta",
-        "tolong",
-        "dicetakin",
-        "nota",
-        "pembayarannya",
-        "deh",
-        "kak"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "menu yang paling manis buat siang gini apa dong mas",
       "structure_id": "recommendation_09",
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.8609,
+      "intent_confidence": 0.8642,
       "tokens": [
         "menu",
         "yang",
@@ -1667,7 +1459,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.568,
+      "intent_confidence": 0.5442,
       "tokens": [
         "nasi",
         "ayam",
@@ -1706,35 +1498,12 @@
       ]
     },
     {
-      "text": "yang pertama dibatalkan",
-      "structure_id": "remove_item_05",
-      "error_type": "intent",
-      "true_intent": "remove_item",
-      "pred_intent": "add_order",
-      "intent_confidence": 0.4994,
-      "tokens": [
-        "yang",
-        "pertama",
-        "dibatalkan"
-      ],
-      "true_tags": [
-        "B-menu_ref",
-        "I-menu_ref",
-        "O"
-      ],
-      "pred_tags": [
-        "B-menu_ref",
-        "I-menu_ref",
-        "O"
-      ]
-    },
-    {
       "text": "salah semua tadi kak reset keranjangnya dari awal deh",
       "structure_id": "cancel_order_12",
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.4747,
+      "intent_confidence": 0.5837,
       "tokens": [
         "salah",
         "semua",
@@ -1770,50 +1539,12 @@
       ]
     },
     {
-      "text": "menu yang paling dingin buat siang gini apa",
-      "structure_id": "recommendation_09",
-      "error_type": "slot",
-      "true_intent": "recommendation",
-      "pred_intent": "recommendation",
-      "intent_confidence": 0.9044,
-      "tokens": [
-        "menu",
-        "yang",
-        "paling",
-        "dingin",
-        "buat",
-        "siang",
-        "gini",
-        "apa"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "B-variant",
-        "O",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "bisa ganti banyaknya crispy jadi lima nggak kak",
       "structure_id": "update_quantity_13",
       "error_type": "both",
       "true_intent": "update_quantity",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4275,
+      "intent_confidence": 0.3847,
       "tokens": [
         "bisa",
         "ganti",
@@ -1851,7 +1582,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.4054,
+      "intent_confidence": 0.5819,
       "tokens": [
         "bisa",
         "ambilin",
@@ -1880,7 +1611,7 @@
       "error_type": "slot",
       "true_intent": "add_order",
       "pred_intent": "add_order",
-      "intent_confidence": 0.5963,
+      "intent_confidence": 0.7193,
       "tokens": [
         "orderin",
         "no",
@@ -1901,7 +1632,7 @@
         "O",
         "B-menu_number",
         "I-menu_number",
-        "O",
+        "B-menu",
         "O",
         "B-quantity"
       ]
@@ -1912,7 +1643,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "other",
-      "intent_confidence": 0.2594,
+      "intent_confidence": 0.238,
       "tokens": [
         "kayaknya",
         "saya",
@@ -1953,10 +1684,10 @@
     {
       "text": "masukin nomer sebelas hangat nya 1 aja",
       "structure_id": "add_order_07",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "add_order",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.3341,
+      "pred_intent": "add_order",
+      "intent_confidence": 0.3721,
       "tokens": [
         "masukin",
         "nomer",
@@ -1991,7 +1722,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.4964,
+      "intent_confidence": 0.5088,
       "tokens": [
         "teh",
         "yang",
@@ -2035,7 +1766,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.4289,
+      "intent_confidence": 0.4029,
       "tokens": [
         "es",
         "krim",
@@ -2077,28 +1808,56 @@
       ]
     },
     {
-      "text": "untuk nomer 12 nya nggak usah dimasukin ke orderan dong",
-      "structure_id": "remove_item_11",
+      "text": "keranjang pesanannya dikosongin total nih mas",
+      "structure_id": "cancel_order_14",
       "error_type": "intent",
-      "true_intent": "remove_item",
-      "pred_intent": "cancel_order",
-      "intent_confidence": 0.3262,
+      "true_intent": "cancel_order",
+      "pred_intent": "order_summary",
+      "intent_confidence": 0.296,
       "tokens": [
-        "untuk",
-        "nomer",
-        "12",
-        "nya",
-        "nggak",
-        "usah",
-        "dimasukin",
-        "ke",
-        "orderan",
-        "dong"
+        "keranjang",
+        "pesanannya",
+        "dikosongin",
+        "total",
+        "nih",
+        "mas"
       ],
       "true_tags": [
         "O",
-        "B-menu_number",
-        "I-menu_number",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
+      "text": "kalau mau yang hemat bagusnya pesan apa kak",
+      "structure_id": "recommendation_07",
+      "error_type": "slot",
+      "true_intent": "recommendation",
+      "pred_intent": "recommendation",
+      "intent_confidence": 0.7022,
+      "tokens": [
+        "kalau",
+        "mau",
+        "yang",
+        "hemat",
+        "bagusnya",
+        "pesan",
+        "apa",
+        "kak"
+      ],
+      "true_tags": [
+        "O",
         "O",
         "O",
         "O",
@@ -2109,11 +1868,9 @@
       ],
       "pred_tags": [
         "O",
-        "B-menu_number",
-        "I-menu_number",
         "O",
         "O",
-        "O",
+        "B-variant",
         "O",
         "O",
         "O",
@@ -2126,7 +1883,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.3002,
+      "intent_confidence": 0.374,
       "tokens": [
         "kayaknya",
         "saya",
@@ -2159,53 +1916,12 @@
       ]
     },
     {
-      "text": "kalau bayar pakai uang tunai ada kembalian nggak kak",
-      "structure_id": "other_08",
-      "error_type": "intent",
-      "true_intent": "other",
-      "pred_intent": "query_menu",
-      "intent_confidence": 0.421,
-      "tokens": [
-        "kalau",
-        "bayar",
-        "pakai",
-        "uang",
-        "tunai",
-        "ada",
-        "kembalian",
-        "nggak",
-        "kak"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "kayaknya aku nggak jadi beli apa apa dulu ya mbak",
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "other",
-      "intent_confidence": 0.2729,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.2367,
       "tokens": [
         "kayaknya",
         "aku",
@@ -2249,7 +1965,7 @@
       "error_type": "slot",
       "true_intent": "query_menu",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.6658,
+      "intent_confidence": 0.7918,
       "tokens": [
         "kalau",
         "mineral",
@@ -2287,7 +2003,7 @@
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.669,
+      "intent_confidence": 0.6914,
       "tokens": [
         "halo",
         "ada",
@@ -2322,7 +2038,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.8665,
+      "intent_confidence": 0.8726,
       "tokens": [
         "menu",
         "yang",
@@ -2360,10 +2076,10 @@
     {
       "text": "yang lain tetep lanjut tapi ice tea nya jangan kak",
       "structure_id": "remove_item_12",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "remove_item",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.3721,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.378,
       "tokens": [
         "yang",
         "lain",
@@ -2407,7 +2123,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.6954,
+      "intent_confidence": 0.7753,
       "tokens": [
         "kalau",
         "mau",
@@ -2443,53 +2159,12 @@
       ]
     },
     {
-      "text": "untuk no 1 nya batal dimasukin ke orderan aja",
-      "structure_id": "remove_item_11",
-      "error_type": "intent",
-      "true_intent": "remove_item",
-      "pred_intent": "cancel_order",
-      "intent_confidence": 0.3128,
-      "tokens": [
-        "untuk",
-        "no",
-        "1",
-        "nya",
-        "batal",
-        "dimasukin",
-        "ke",
-        "orderan",
-        "aja"
-      ],
-      "true_tags": [
-        "O",
-        "B-menu_number",
-        "I-menu_number",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "B-menu_number",
-        "I-menu_number",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "permisi ada orang di sana kah kak",
       "structure_id": "greeting_09",
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.9023,
+      "intent_confidence": 0.9373,
       "tokens": [
         "permisi",
         "ada",
@@ -2521,10 +2196,10 @@
     {
       "text": "yang lain tetep lanjut tapi mie ayam nya hapus",
       "structure_id": "remove_item_12",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "remove_item",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.3948,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3455,
       "tokens": [
         "yang",
         "lain",
@@ -2560,12 +2235,41 @@
       ]
     },
     {
+      "text": "keranjang pesanannya direset total mas",
+      "structure_id": "cancel_order_14",
+      "error_type": "intent",
+      "true_intent": "cancel_order",
+      "pred_intent": "order_summary",
+      "intent_confidence": 0.2442,
+      "tokens": [
+        "keranjang",
+        "pesanannya",
+        "direset",
+        "total",
+        "mas"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
       "text": "menu yang paling pedas buat siang gini apa ya mas",
       "structure_id": "recommendation_09",
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.8232,
+      "intent_confidence": 0.8365,
       "tokens": [
         "menu",
         "yang",
@@ -2609,7 +2313,7 @@
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.7937,
+      "intent_confidence": 0.7753,
       "tokens": [
         "halo",
         "ada",
@@ -2641,7 +2345,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.9252,
+      "intent_confidence": 0.9447,
       "tokens": [
         "menu",
         "yang",
@@ -2676,10 +2380,10 @@
     {
       "text": "orderin no 15 original nya dua ya",
       "structure_id": "add_order_07",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "add_order",
-      "pred_intent": "order_summary",
-      "intent_confidence": 0.4008,
+      "pred_intent": "add_order",
+      "intent_confidence": 0.3548,
       "tokens": [
         "orderin",
         "no",
@@ -2714,7 +2418,7 @@
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.7062,
+      "intent_confidence": 0.7138,
       "tokens": [
         "halo",
         "ada",
@@ -2744,53 +2448,12 @@
       ]
     },
     {
-      "text": "bisa ganti banyaknya kopi susu jadi empat nggak mas",
-      "structure_id": "update_quantity_13",
-      "error_type": "intent",
-      "true_intent": "update_quantity",
-      "pred_intent": "update_note",
-      "intent_confidence": 0.3906,
-      "tokens": [
-        "bisa",
-        "ganti",
-        "banyaknya",
-        "kopi",
-        "susu",
-        "jadi",
-        "empat",
-        "nggak",
-        "mas"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "menu yang paling manis buat siang gini apa nih",
       "structure_id": "recommendation_09",
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.8783,
+      "intent_confidence": 0.8772,
       "tokens": [
         "menu",
         "yang",
@@ -2831,7 +2494,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.4519,
+      "intent_confidence": 0.5632,
       "tokens": [
         "salah",
         "semua",
@@ -2869,7 +2532,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "other",
-      "intent_confidence": 0.2445,
+      "intent_confidence": 0.2036,
       "tokens": [
         "kayaknya",
         "aku",
@@ -2908,125 +2571,21 @@
       ]
     },
     {
-      "text": "bisa ganti banyaknya jus jeruk jadi 5 nggak mas",
-      "structure_id": "update_quantity_13",
+      "text": "keranjang pesanannya direset total deh mbak",
+      "structure_id": "cancel_order_14",
       "error_type": "intent",
-      "true_intent": "update_quantity",
-      "pred_intent": "update_note",
-      "intent_confidence": 0.4005,
+      "true_intent": "cancel_order",
+      "pred_intent": "confirm_order",
+      "intent_confidence": 0.3249,
       "tokens": [
-        "bisa",
-        "ganti",
-        "banyaknya",
-        "jus",
-        "jeruk",
-        "jadi",
-        "5",
-        "nggak",
-        "mas"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ]
-    },
-    {
-      "text": "sekalian plus jus alpukat sepasang ya",
-      "structure_id": "add_order_08",
-      "error_type": "slot",
-      "true_intent": "add_order",
-      "pred_intent": "add_order",
-      "intent_confidence": 0.619,
-      "tokens": [
-        "sekalian",
-        "plus",
-        "jus",
-        "alpukat",
-        "sepasang",
-        "ya"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "B-quantity",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "O"
-      ]
-    },
-    {
-      "text": "yang ketiga dihapus ya mbak",
-      "structure_id": "remove_item_05",
-      "error_type": "intent",
-      "true_intent": "remove_item",
-      "pred_intent": "cancel_order",
-      "intent_confidence": 0.3279,
-      "tokens": [
-        "yang",
-        "ketiga",
-        "dihapus",
-        "ya",
+        "keranjang",
+        "pesanannya",
+        "direset",
+        "total",
+        "deh",
         "mbak"
       ],
       "true_tags": [
-        "B-menu_ref",
-        "I-menu_ref",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "B-menu_ref",
-        "I-menu_ref",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
-      "text": "kalau mau yang murah bagusnya pesan apa",
-      "structure_id": "recommendation_07",
-      "error_type": "intent",
-      "true_intent": "recommendation",
-      "pred_intent": "query_menu",
-      "intent_confidence": 0.4355,
-      "tokens": [
-        "kalau",
-        "mau",
-        "yang",
-        "murah",
-        "bagusnya",
-        "pesan",
-        "apa"
-      ],
-      "true_tags": [
-        "O",
         "O",
         "O",
         "O",
@@ -3035,7 +2594,6 @@
         "O"
       ],
       "pred_tags": [
-        "O",
         "O",
         "O",
         "O",
@@ -3050,7 +2608,7 @@
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.8302,
+      "intent_confidence": 0.8213,
       "tokens": [
         "halo",
         "ada",
@@ -3085,10 +2643,10 @@
     {
       "text": "masukin nomor 6 less sugar nya lima",
       "structure_id": "add_order_07",
-      "error_type": "slot",
+      "error_type": "both",
       "true_intent": "add_order",
-      "pred_intent": "add_order",
-      "intent_confidence": 0.5153,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.4336,
       "tokens": [
         "masukin",
         "nomor",
@@ -3120,10 +2678,10 @@
     {
       "text": "yang lain tetep lanjut tapi teh tarik nya jangan",
       "structure_id": "remove_item_12",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "remove_item",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.3744,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3435,
       "tokens": [
         "yang",
         "lain",
@@ -3159,12 +2717,44 @@
       ]
     },
     {
+      "text": "keranjang pesanannya direset total deh mas",
+      "structure_id": "cancel_order_14",
+      "error_type": "intent",
+      "true_intent": "cancel_order",
+      "pred_intent": "confirm_order",
+      "intent_confidence": 0.3214,
+      "tokens": [
+        "keranjang",
+        "pesanannya",
+        "direset",
+        "total",
+        "deh",
+        "mas"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
       "text": "keranjang pesanannya dikosongin total nih kak",
       "structure_id": "cancel_order_14",
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.2787,
+      "intent_confidence": 0.3244,
       "tokens": [
         "keranjang",
         "pesanannya",
@@ -3196,7 +2786,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.6008,
+      "intent_confidence": 0.5148,
       "tokens": [
         "varian",
         "nomor",
@@ -3234,7 +2824,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.4897,
+      "intent_confidence": 0.498,
       "tokens": [
         "bisa",
         "pesenin",
@@ -3266,7 +2856,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.2214,
+      "intent_confidence": 0.259,
       "tokens": [
         "kayaknya",
         "saya",
@@ -3299,56 +2889,12 @@
       ]
     },
     {
-      "text": "krispi yang di keranjang ganti pilihannya jadi less sugar deh",
-      "structure_id": "update_note_14",
-      "error_type": "intent",
-      "true_intent": "update_note",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.4778,
-      "tokens": [
-        "krispi",
-        "yang",
-        "di",
-        "keranjang",
-        "ganti",
-        "pilihannya",
-        "jadi",
-        "less",
-        "sugar",
-        "deh"
-      ],
-      "true_tags": [
-        "B-menu",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "B-variant",
-        "I-variant",
-        "O"
-      ],
-      "pred_tags": [
-        "B-menu",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "B-variant",
-        "I-variant",
-        "O"
-      ]
-    },
-    {
       "text": "salah semua tadi kak kosongkan keranjangnya dari awal",
       "structure_id": "cancel_order_12",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.2751,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3042,
       "tokens": [
         "salah",
         "semua",
@@ -3386,7 +2932,7 @@
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.4178,
+      "intent_confidence": 0.4142,
       "tokens": [
         "kalau",
         "bayar",
@@ -3419,50 +2965,12 @@
       ]
     },
     {
-      "text": "bisa ganti banyaknya aqua jadi 3 nggak mas",
-      "structure_id": "update_quantity_13",
-      "error_type": "intent",
-      "true_intent": "update_quantity",
-      "pred_intent": "update_note",
-      "intent_confidence": 0.2989,
-      "tokens": [
-        "bisa",
-        "ganti",
-        "banyaknya",
-        "aqua",
-        "jadi",
-        "3",
-        "nggak",
-        "mas"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "nanti minta tolong dicetakin struk pembayarannya nih mas",
       "structure_id": "other_14",
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.2991,
+      "intent_confidence": 0.3278,
       "tokens": [
         "nanti",
         "minta",
@@ -3500,7 +3008,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.4132,
+      "intent_confidence": 0.5206,
       "tokens": [
         "salah",
         "semua",
@@ -3541,7 +3049,7 @@
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.5284,
+      "intent_confidence": 0.5411,
       "tokens": [
         "kalau",
         "bayar",
@@ -3576,7 +3084,7 @@
       "error_type": "both",
       "true_intent": "add_order",
       "pred_intent": "update_note",
-      "intent_confidence": 0.8987,
+      "intent_confidence": 0.9443,
       "tokens": [
         "masukin",
         "nomer",
@@ -3611,7 +3119,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.5119,
+      "intent_confidence": 0.4585,
       "tokens": [
         "ayam",
         "yang",
@@ -3652,7 +3160,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.2785,
+      "intent_confidence": 0.34,
       "tokens": [
         "kayaknya",
         "aku",
@@ -3690,7 +3198,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.3039,
+      "intent_confidence": 0.3351,
       "tokens": [
         "bisa",
         "pesenin",
@@ -3719,7 +3227,7 @@
       "error_type": "both",
       "true_intent": "remove_item",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4629,
+      "intent_confidence": 0.3616,
       "tokens": [
         "yang",
         "lain",
@@ -3759,8 +3267,8 @@
       "structure_id": "cancel_order_14",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "order_summary",
-      "intent_confidence": 0.2485,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.2722,
       "tokens": [
         "keranjang",
         "pesanannya",
@@ -3784,22 +3292,22 @@
       ]
     },
     {
-      "text": "kalau bayar pakai uang tunai ada kembaliannya nggak mas",
-      "structure_id": "other_08",
+      "text": "salah semua tadi mbak reset keranjangnya dari awal nih",
+      "structure_id": "cancel_order_12",
       "error_type": "intent",
-      "true_intent": "other",
-      "pred_intent": "query_menu",
-      "intent_confidence": 0.4121,
+      "true_intent": "cancel_order",
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.6019,
       "tokens": [
-        "kalau",
-        "bayar",
-        "pakai",
-        "uang",
-        "tunai",
-        "ada",
-        "kembaliannya",
-        "nggak",
-        "mas"
+        "salah",
+        "semua",
+        "tadi",
+        "mbak",
+        "reset",
+        "keranjangnya",
+        "dari",
+        "awal",
+        "nih"
       ],
       "true_tags": [
         "O",
@@ -3823,16 +3331,466 @@
         "O",
         "O"
       ]
+    },
+    {
+      "text": "menu yang paling manis buat siang gini apa nih kak",
+      "structure_id": "recommendation_09",
+      "error_type": "slot",
+      "true_intent": "recommendation",
+      "pred_intent": "recommendation",
+      "intent_confidence": 0.8931,
+      "tokens": [
+        "menu",
+        "yang",
+        "paling",
+        "manis",
+        "buat",
+        "siang",
+        "gini",
+        "apa",
+        "nih",
+        "kak"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "B-variant",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
+      "text": "yang lain tetep lanjut tapi mineral nya jangan",
+      "structure_id": "remove_item_12",
+      "error_type": "both",
+      "true_intent": "remove_item",
+      "pred_intent": "update_quantity",
+      "intent_confidence": 0.3008,
+      "tokens": [
+        "yang",
+        "lain",
+        "tetep",
+        "lanjut",
+        "tapi",
+        "mineral",
+        "nya",
+        "jangan"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-menu",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "B-menu_ref",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-menu",
+        "O",
+        "O"
+      ]
+    },
+    {
+      "text": "kalau bayar pakai uang tunai ada kembalian nggak",
+      "structure_id": "other_08",
+      "error_type": "intent",
+      "true_intent": "other",
+      "pred_intent": "query_menu",
+      "intent_confidence": 0.3719,
+      "tokens": [
+        "kalau",
+        "bayar",
+        "pakai",
+        "uang",
+        "tunai",
+        "ada",
+        "kembalian",
+        "nggak"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
+      "text": "nanti minta tolong dicetakin nota pembayarannya deh",
+      "structure_id": "other_14",
+      "error_type": "intent",
+      "true_intent": "other",
+      "pred_intent": "order_summary",
+      "intent_confidence": 0.3577,
+      "tokens": [
+        "nanti",
+        "minta",
+        "tolong",
+        "dicetakin",
+        "nota",
+        "pembayarannya",
+        "deh"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
+      "text": "yang lain tetep lanjut tapi es jeruk nya jangan",
+      "structure_id": "remove_item_12",
+      "error_type": "slot",
+      "true_intent": "remove_item",
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3334,
+      "tokens": [
+        "yang",
+        "lain",
+        "tetep",
+        "lanjut",
+        "tapi",
+        "es",
+        "jeruk",
+        "nya",
+        "jangan"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-menu",
+        "I-menu",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "B-menu_ref",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-menu",
+        "I-menu",
+        "O",
+        "O"
+      ]
+    },
+    {
+      "text": "permisi ada orang di sana nggak",
+      "structure_id": "greeting_09",
+      "error_type": "intent",
+      "true_intent": "greeting",
+      "pred_intent": "other",
+      "intent_confidence": 0.8717,
+      "tokens": [
+        "permisi",
+        "ada",
+        "orang",
+        "di",
+        "sana",
+        "nggak"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
+      "text": "keranjang pesanannya direset total",
+      "structure_id": "cancel_order_14",
+      "error_type": "intent",
+      "true_intent": "cancel_order",
+      "pred_intent": "order_summary",
+      "intent_confidence": 0.4276,
+      "tokens": [
+        "keranjang",
+        "pesanannya",
+        "direset",
+        "total"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
+      "text": "menu yang paling hangat buat siang gini apa deh mbak",
+      "structure_id": "recommendation_09",
+      "error_type": "slot",
+      "true_intent": "recommendation",
+      "pred_intent": "recommendation",
+      "intent_confidence": 0.9442,
+      "tokens": [
+        "menu",
+        "yang",
+        "paling",
+        "hangat",
+        "buat",
+        "siang",
+        "gini",
+        "apa",
+        "deh",
+        "mbak"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "B-variant",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
+      "text": "bisa pesenin yang pertama nggak",
+      "structure_id": "add_order_12",
+      "error_type": "intent",
+      "true_intent": "add_order",
+      "pred_intent": "order_summary",
+      "intent_confidence": 0.3626,
+      "tokens": [
+        "bisa",
+        "pesenin",
+        "yang",
+        "pertama",
+        "nggak"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "B-menu_ref",
+        "I-menu_ref",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "B-menu_ref",
+        "I-menu_ref",
+        "O"
+      ]
+    },
+    {
+      "text": "es kopi yang di keranjang ubah pilihannya jadi tanpa tulang",
+      "structure_id": "update_note_14",
+      "error_type": "intent",
+      "true_intent": "update_note",
+      "pred_intent": "update_quantity",
+      "intent_confidence": 0.5501,
+      "tokens": [
+        "es",
+        "kopi",
+        "yang",
+        "di",
+        "keranjang",
+        "ubah",
+        "pilihannya",
+        "jadi",
+        "tanpa",
+        "tulang"
+      ],
+      "true_tags": [
+        "B-menu",
+        "I-menu",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-variant",
+        "I-variant"
+      ],
+      "pred_tags": [
+        "B-menu",
+        "I-menu",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-variant",
+        "I-variant"
+      ]
+    },
+    {
+      "text": "roti bakar yang di keranjang ganti pilihannya jadi tanpa es dong",
+      "structure_id": "update_note_14",
+      "error_type": "intent",
+      "true_intent": "update_note",
+      "pred_intent": "update_quantity",
+      "intent_confidence": 0.6652,
+      "tokens": [
+        "roti",
+        "bakar",
+        "yang",
+        "di",
+        "keranjang",
+        "ganti",
+        "pilihannya",
+        "jadi",
+        "tanpa",
+        "es",
+        "dong"
+      ],
+      "true_tags": [
+        "B-menu",
+        "I-menu",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-variant",
+        "I-variant",
+        "O"
+      ],
+      "pred_tags": [
+        "B-menu",
+        "I-menu",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-variant",
+        "I-variant",
+        "O"
+      ]
+    },
+    {
+      "text": "bisa ambilin yang barusan nggak mbak",
+      "structure_id": "add_order_12",
+      "error_type": "intent",
+      "true_intent": "add_order",
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3339,
+      "tokens": [
+        "bisa",
+        "ambilin",
+        "yang",
+        "barusan",
+        "nggak",
+        "mbak"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "B-menu_ref",
+        "I-menu_ref",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "B-menu_ref",
+        "I-menu_ref",
+        "O",
+        "O"
+      ]
     }
   ],
   "test_oov_menu": [
     {
       "text": "yang lain tetep lanjut tapi nasi uduk nya hapus mas",
       "structure_id": "remove_item_12",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "remove_item",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.2693,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3556,
       "tokens": [
         "yang",
         "lain",
@@ -3873,10 +3831,10 @@
     {
       "text": "yang lain tetep lanjut tapi tahu crispy nya jangan kak",
       "structure_id": "remove_item_12",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "remove_item",
-      "pred_intent": "update_note",
-      "intent_confidence": 0.431,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3197,
       "tokens": [
         "yang",
         "lain",
@@ -3907,7 +3865,7 @@
         "O",
         "O",
         "O",
-        "B-menu",
+        "O",
         "B-menu",
         "O",
         "O",
@@ -3920,7 +3878,7 @@
       "error_type": "both",
       "true_intent": "remove_item",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.3368,
+      "intent_confidence": 0.2924,
       "tokens": [
         "yang",
         "lain",
@@ -3964,7 +3922,7 @@
       "error_type": "slot",
       "true_intent": "query_menu",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.6122,
+      "intent_confidence": 0.703,
       "tokens": [
         "masih",
         "ada",
@@ -4005,7 +3963,7 @@
       "error_type": "slot",
       "true_intent": "query_menu",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.6906,
+      "intent_confidence": 0.7624,
       "tokens": [
         "masih",
         "ada",
@@ -4041,44 +3999,12 @@
       ]
     },
     {
-      "text": "sekalian plus cireng bumbu 3 aja",
-      "structure_id": "add_order_08",
-      "error_type": "slot",
-      "true_intent": "add_order",
-      "pred_intent": "add_order",
-      "intent_confidence": 0.5429,
-      "tokens": [
-        "sekalian",
-        "plus",
-        "cireng",
-        "bumbu",
-        "3",
-        "aja"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "B-quantity",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "B-menu",
-        "O",
-        "B-quantity",
-        "O"
-      ]
-    },
-    {
       "text": "bisa ganti banyaknya soto betawi jadi 1 nggak mas",
       "structure_id": "update_quantity_13",
       "error_type": "intent",
       "true_intent": "update_quantity",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4672,
+      "intent_confidence": 0.3525,
       "tokens": [
         "bisa",
         "ganti",
@@ -4119,7 +4045,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.4401,
+      "intent_confidence": 0.4543,
       "tokens": [
         "milkshake",
         "stroberi",
@@ -4162,8 +4088,8 @@
       "structure_id": "remove_item_12",
       "error_type": "both",
       "true_intent": "remove_item",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.3702,
+      "pred_intent": "update_note",
+      "intent_confidence": 0.3687,
       "tokens": [
         "yang",
         "lain",
@@ -4199,53 +4125,12 @@
       ]
     },
     {
-      "text": "bisa ganti banyaknya nasi uduk jadi satu nggak mbak",
-      "structure_id": "update_quantity_13",
-      "error_type": "intent",
-      "true_intent": "update_quantity",
-      "pred_intent": "update_note",
-      "intent_confidence": 0.2367,
-      "tokens": [
-        "bisa",
-        "ganti",
-        "banyaknya",
-        "nasi",
-        "uduk",
-        "jadi",
-        "satu",
-        "nggak",
-        "mbak"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "yang lain tetep lanjut tapi soto betawi nya jangan mbak",
       "structure_id": "remove_item_12",
       "error_type": "both",
       "true_intent": "remove_item",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.304,
+      "intent_confidence": 0.3404,
       "tokens": [
         "yang",
         "lain",
@@ -4289,7 +4174,7 @@
       "error_type": "slot",
       "true_intent": "add_order",
       "pred_intent": "add_order",
-      "intent_confidence": 0.4575,
+      "intent_confidence": 0.5565,
       "tokens": [
         "sekalian",
         "plus",
@@ -4321,7 +4206,7 @@
       "error_type": "slot",
       "true_intent": "update_quantity",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.5241,
+      "intent_confidence": 0.6421,
       "tokens": [
         "bisa",
         "ganti",
@@ -4359,7 +4244,7 @@
       "error_type": "both",
       "true_intent": "remove_item",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4931,
+      "intent_confidence": 0.4738,
       "tokens": [
         "yang",
         "lain",
@@ -4403,7 +4288,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.4799,
+      "intent_confidence": 0.4742,
       "tokens": [
         "martabak",
         "manis",
@@ -4447,7 +4332,7 @@
       "error_type": "slot",
       "true_intent": "query_menu",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.7017,
+      "intent_confidence": 0.7533,
       "tokens": [
         "masih",
         "ada",
@@ -4473,49 +4358,8 @@
         "O",
         "O",
         "O",
-        "B-menu",
         "O",
         "O",
-        "O"
-      ]
-    },
-    {
-      "text": "bisa ubah banyaknya milkshake stroberi jadi sepasang nggak mas",
-      "structure_id": "update_quantity_13",
-      "error_type": "intent",
-      "true_intent": "update_quantity",
-      "pred_intent": "update_note",
-      "intent_confidence": 0.4277,
-      "tokens": [
-        "bisa",
-        "ubah",
-        "banyaknya",
-        "milkshake",
-        "stroberi",
-        "jadi",
-        "sepasang",
-        "nggak",
-        "mas"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "B-quantity",
         "O",
         "O"
       ]
@@ -4523,10 +4367,10 @@
     {
       "text": "dimsum udang yang di keranjang ubah pilihannya jadi tanpa es ya",
       "structure_id": "update_note_14",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "update_note",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.4622,
+      "pred_intent": "update_note",
+      "intent_confidence": 0.4831,
       "tokens": [
         "dimsum",
         "udang",
@@ -4573,7 +4417,7 @@
       "error_type": "slot",
       "true_intent": "add_order",
       "pred_intent": "add_order",
-      "intent_confidence": 0.6827,
+      "intent_confidence": 0.7586,
       "tokens": [
         "sekalian",
         "sama",
@@ -4602,7 +4446,7 @@
       "error_type": "slot",
       "true_intent": "query_menu",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.7691,
+      "intent_confidence": 0.8466,
       "tokens": [
         "kalau",
         "dimsum",
@@ -4626,7 +4470,7 @@
       "pred_tags": [
         "O",
         "O",
-        "O",
+        "B-menu",
         "O",
         "O",
         "O",
@@ -4640,7 +4484,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.4885,
+      "intent_confidence": 0.5056,
       "tokens": [
         "milkshake",
         "stroberi",
@@ -4684,10 +4528,10 @@
     {
       "text": "yang lain tetep lanjut tapi dimsum udang nya hapus mbak",
       "structure_id": "remove_item_12",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "remove_item",
-      "pred_intent": "update_note",
-      "intent_confidence": 0.3271,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3499,
       "tokens": [
         "yang",
         "lain",
@@ -4731,7 +4575,7 @@
       "error_type": "both",
       "true_intent": "remove_item",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4008,
+      "intent_confidence": 0.3335,
       "tokens": [
         "yang",
         "lain",
@@ -4772,7 +4616,7 @@
       "error_type": "both",
       "true_intent": "remove_item",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4182,
+      "intent_confidence": 0.4595,
       "tokens": [
         "yang",
         "lain",
@@ -4810,10 +4654,10 @@
     {
       "text": "yang lain tetep lanjut tapi milkshake stroberi nya hapus kak",
       "structure_id": "remove_item_12",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "remove_item",
-      "pred_intent": "update_note",
-      "intent_confidence": 0.3541,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3796,
       "tokens": [
         "yang",
         "lain",
@@ -4857,7 +4701,7 @@
       "error_type": "intent",
       "true_intent": "update_quantity",
       "pred_intent": "update_note",
-      "intent_confidence": 0.6525,
+      "intent_confidence": 0.6727,
       "tokens": [
         "bisa",
         "ganti",
@@ -4898,7 +4742,7 @@
       "error_type": "slot",
       "true_intent": "update_note",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4807,
+      "intent_confidence": 0.6061,
       "tokens": [
         "cireng",
         "bumbu",
@@ -4945,7 +4789,7 @@
       "error_type": "slot",
       "true_intent": "update_quantity",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.6777,
+      "intent_confidence": 0.8182,
       "tokens": [
         "bisa",
         "ubah",
@@ -4983,7 +4827,7 @@
       "error_type": "slot",
       "true_intent": "update_note",
       "pred_intent": "update_note",
-      "intent_confidence": 0.5133,
+      "intent_confidence": 0.5989,
       "tokens": [
         "matcha",
         "latte",
@@ -5030,7 +4874,7 @@
       "error_type": "intent",
       "true_intent": "update_quantity",
       "pred_intent": "update_note",
-      "intent_confidence": 0.6596,
+      "intent_confidence": 0.5107,
       "tokens": [
         "bisa",
         "ubah",
@@ -5071,7 +4915,7 @@
       "error_type": "slot",
       "true_intent": "query_menu",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.7574,
+      "intent_confidence": 0.8461,
       "tokens": [
         "kalau",
         "dimsum",
@@ -5097,7 +4941,7 @@
       "pred_tags": [
         "O",
         "O",
-        "O",
+        "I-menu",
         "O",
         "O",
         "O",
@@ -5109,10 +4953,10 @@
     {
       "text": "yang lain tetep lanjut tapi seblak ceker nya hapus",
       "structure_id": "remove_item_12",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "remove_item",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.3673,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3051,
       "tokens": [
         "yang",
         "lain",
@@ -5148,53 +4992,12 @@
       ]
     },
     {
-      "text": "rawon daging yang di keranjang ganti pilihannya jadi seger",
-      "structure_id": "update_note_14",
-      "error_type": "intent",
-      "true_intent": "update_note",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.5156,
-      "tokens": [
-        "rawon",
-        "daging",
-        "yang",
-        "di",
-        "keranjang",
-        "ganti",
-        "pilihannya",
-        "jadi",
-        "seger"
-      ],
-      "true_tags": [
-        "B-menu",
-        "I-menu",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "B-variant"
-      ],
-      "pred_tags": [
-        "B-menu",
-        "I-menu",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "B-variant"
-      ]
-    },
-    {
       "text": "sekalian sama dimsum udang dua deh",
       "structure_id": "add_order_08",
       "error_type": "slot",
       "true_intent": "add_order",
       "pred_intent": "add_order",
-      "intent_confidence": 0.3067,
+      "intent_confidence": 0.3678,
       "tokens": [
         "sekalian",
         "sama",
@@ -5226,7 +5029,7 @@
       "error_type": "slot",
       "true_intent": "query_menu",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.6475,
+      "intent_confidence": 0.6513,
       "tokens": [
         "masih",
         "ada",
@@ -5252,7 +5055,7 @@
         "O",
         "O",
         "O",
-        "I-menu",
+        "O",
         "O",
         "O",
         "O"
@@ -5264,7 +5067,7 @@
       "error_type": "intent",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.6089,
+      "intent_confidence": 0.6168,
       "tokens": [
         "nasi",
         "uduk",
@@ -5308,10 +5111,10 @@
     {
       "text": "matcha latte yang di keranjang ubah pilihannya jadi tanpa acar deh",
       "structure_id": "update_note_14",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "update_note",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.4293,
+      "pred_intent": "update_note",
+      "intent_confidence": 0.499,
       "tokens": [
         "matcha",
         "latte",
@@ -5358,7 +5161,7 @@
       "error_type": "slot",
       "true_intent": "update_note",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4816,
+      "intent_confidence": 0.535,
       "tokens": [
         "cireng",
         "bumbu",
@@ -5402,7 +5205,7 @@
       "error_type": "both",
       "true_intent": "remove_item",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.3516,
+      "intent_confidence": 0.3126,
       "tokens": [
         "yang",
         "lain",
@@ -5446,7 +5249,7 @@
       "error_type": "slot",
       "true_intent": "query_menu",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.7345,
+      "intent_confidence": 0.8341,
       "tokens": [
         "kalau",
         "tahu",
@@ -5484,7 +5287,7 @@
       "error_type": "slot",
       "true_intent": "query_menu",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.7708,
+      "intent_confidence": 0.8579,
       "tokens": [
         "masih",
         "ada",
@@ -5527,7 +5330,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.9409,
+      "intent_confidence": 0.9484,
       "tokens": [
         "menu",
         "yang",
@@ -5570,8 +5373,8 @@
       "structure_id": "update_quantity_13",
       "error_type": "intent",
       "true_intent": "update_quantity",
-      "pred_intent": "update_note",
-      "intent_confidence": 0.2193,
+      "pred_intent": "order_summary",
+      "intent_confidence": 0.2178,
       "tokens": [
         "bisa",
         "ubah",
@@ -5608,8 +5411,8 @@
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "repeat",
-      "intent_confidence": 0.2648,
+      "pred_intent": "other",
+      "intent_confidence": 0.2466,
       "tokens": [
         "kayaknya",
         "saya",
@@ -5650,7 +5453,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.2932,
+      "intent_confidence": 0.3451,
       "tokens": [
         "kayaknya",
         "gw",
@@ -5688,7 +5491,7 @@
       "error_type": "both",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.5616,
+      "intent_confidence": 0.6025,
       "tokens": [
         "please",
         "varian",
@@ -5729,7 +5532,7 @@
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.9623,
+      "intent_confidence": 0.9658,
       "tokens": [
         "permisi",
         "ada",
@@ -5767,7 +5570,7 @@
       "error_type": "intent",
       "true_intent": "update_quantity",
       "pred_intent": "update_note",
-      "intent_confidence": 0.3642,
+      "intent_confidence": 0.3064,
       "tokens": [
         "bisa",
         "ubah",
@@ -5808,7 +5611,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.3606,
+      "intent_confidence": 0.4467,
       "tokens": [
         "kayaknya",
         "gue",
@@ -5845,8 +5648,8 @@
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "other",
-      "intent_confidence": 0.3365,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3454,
       "tokens": [
         "kayaknya",
         "saya",
@@ -5885,56 +5688,12 @@
       ]
     },
     {
-      "text": "kayaknya aku gak jadi beli apa apa dulu deh mba",
-      "structure_id": "cancel_order_06",
-      "error_type": "intent",
-      "true_intent": "cancel_order",
-      "pred_intent": "remove_item",
-      "intent_confidence": 0.2438,
-      "tokens": [
-        "kayaknya",
-        "aku",
-        "gak",
-        "jadi",
-        "beli",
-        "apa",
-        "apa",
-        "dulu",
-        "deh",
-        "mba"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "kayaknya gw cancel mesen apa apa dulu aja mas",
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "repeat",
-      "intent_confidence": 0.2309,
+      "intent_confidence": 0.2132,
       "tokens": [
         "kayaknya",
         "gw",
@@ -5975,7 +5734,7 @@
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.2492,
+      "intent_confidence": 0.3171,
       "tokens": [
         "nanti",
         "minta",
@@ -6008,53 +5767,12 @@
       ]
     },
     {
-      "text": "salah semua tadi bang kosongkan keranjangnya dari awal dong",
-      "structure_id": "cancel_order_12",
-      "error_type": "intent",
-      "true_intent": "cancel_order",
-      "pred_intent": "remove_item",
-      "intent_confidence": 0.2837,
-      "tokens": [
-        "salah",
-        "semua",
-        "tadi",
-        "bang",
-        "kosongkan",
-        "keranjangnya",
-        "dari",
-        "awal",
-        "dong"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "menu yang paling spicy buat siang gini apa deh kak",
       "structure_id": "recommendation_09",
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.9314,
+      "intent_confidence": 0.9386,
       "tokens": [
         "menu",
         "yang",
@@ -6098,7 +5816,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.2367,
+      "intent_confidence": 0.2385,
       "tokens": [
         "bisa",
         "pesenin",
@@ -6130,7 +5848,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.2742,
+      "intent_confidence": 0.3608,
       "tokens": [
         "bisa",
         "ambilin",
@@ -6162,7 +5880,7 @@
       "error_type": "slot",
       "true_intent": "update_note",
       "pred_intent": "update_note",
-      "intent_confidence": 0.5805,
+      "intent_confidence": 0.6478,
       "tokens": [
         "dibikin",
         "spicy",
@@ -6200,7 +5918,7 @@
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.2847,
+      "intent_confidence": 0.3018,
       "tokens": [
         "nanti",
         "minta",
@@ -6238,7 +5956,7 @@
       "error_type": "both",
       "true_intent": "recommendation",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.4086,
+      "intent_confidence": 0.4109,
       "tokens": [
         "kalau",
         "mau",
@@ -6276,7 +5994,7 @@
       "error_type": "both",
       "true_intent": "add_order",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.3212,
+      "intent_confidence": 0.3121,
       "tokens": [
         "masukin",
         "no",
@@ -6314,7 +6032,7 @@
       "error_type": "both",
       "true_intent": "remove_item",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.2939,
+      "intent_confidence": 0.2932,
       "tokens": [
         "yang",
         "lain",
@@ -6355,7 +6073,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "repeat",
-      "intent_confidence": 0.3411,
+      "intent_confidence": 0.3208,
       "tokens": [
         "kayaknya",
         "gw",
@@ -6396,7 +6114,7 @@
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.4967,
+      "intent_confidence": 0.4522,
       "tokens": [
         "kalo",
         "bayar",
@@ -6437,7 +6155,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.3007,
+      "intent_confidence": 0.3666,
       "tokens": [
         "kayaknya",
         "gw",
@@ -6475,7 +6193,7 @@
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.4492,
+      "intent_confidence": 0.4786,
       "tokens": [
         "nanti",
         "minta",
@@ -6505,53 +6223,12 @@
       ]
     },
     {
-      "text": "salah semua tadi bro kosongkan keranjangnya dari awal aja",
-      "structure_id": "cancel_order_12",
-      "error_type": "intent",
-      "true_intent": "cancel_order",
-      "pred_intent": "update_quantity",
-      "intent_confidence": 0.3609,
-      "tokens": [
-        "salah",
-        "semua",
-        "tadi",
-        "bro",
-        "kosongkan",
-        "keranjangnya",
-        "dari",
-        "awal",
-        "aja"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "halo ada yang jaga di sana kah bro",
       "structure_id": "greeting_09",
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.8074,
+      "intent_confidence": 0.7932,
       "tokens": [
         "halo",
         "ada",
@@ -6589,7 +6266,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.3441,
+      "intent_confidence": 0.4749,
       "tokens": [
         "bisa",
         "ambilin",
@@ -6620,8 +6297,8 @@
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "other",
-      "intent_confidence": 0.4119,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.3443,
       "tokens": [
         "kayaknya",
         "gw",
@@ -6662,7 +6339,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.2442,
+      "intent_confidence": 0.3574,
       "tokens": [
         "bisa",
         "ambilin",
@@ -6694,7 +6371,7 @@
       "error_type": "intent",
       "true_intent": "greeting",
       "pred_intent": "other",
-      "intent_confidence": 0.8619,
+      "intent_confidence": 0.8268,
       "tokens": [
         "halo",
         "ada",
@@ -6732,7 +6409,7 @@
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "order_summary",
-      "intent_confidence": 0.2367,
+      "intent_confidence": 0.2553,
       "tokens": [
         "nanti",
         "minta",
@@ -6770,7 +6447,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.8347,
+      "intent_confidence": 0.8155,
       "tokens": [
         "menu",
         "yang",
@@ -6814,7 +6491,7 @@
       "error_type": "both",
       "true_intent": "update_quantity",
       "pred_intent": "update_note",
-      "intent_confidence": 0.6309,
+      "intent_confidence": 0.6028,
       "tokens": [
         "bisa",
         "ganti",
@@ -6852,7 +6529,7 @@
       "error_type": "intent",
       "true_intent": "add_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.3847,
+      "intent_confidence": 0.535,
       "tokens": [
         "bisa",
         "ambilin",
@@ -6881,7 +6558,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "other",
-      "intent_confidence": 0.3368,
+      "intent_confidence": 0.3447,
       "tokens": [
         "kayaknya",
         "saya",
@@ -6925,7 +6602,7 @@
       "error_type": "both",
       "true_intent": "update_note",
       "pred_intent": "update_quantity",
-      "intent_confidence": 0.4927,
+      "intent_confidence": 0.4355,
       "tokens": [
         "es",
         "krim",
@@ -6967,12 +6644,44 @@
       ]
     },
     {
+      "text": "keranjang pesanannya dikosongin total nih bang",
+      "structure_id": "cancel_order_14",
+      "error_type": "intent",
+      "true_intent": "cancel_order",
+      "pred_intent": "order_summary",
+      "intent_confidence": 0.2748,
+      "tokens": [
+        "keranjang",
+        "pesanannya",
+        "dikosongin",
+        "total",
+        "nih",
+        "bang"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
       "text": "kayaknya gue cancel beli apa apa dulu kak",
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "remove_item",
-      "intent_confidence": 0.2744,
+      "intent_confidence": 0.2956,
       "tokens": [
         "kayaknya",
         "gue",
@@ -7010,7 +6719,7 @@
       "error_type": "intent",
       "true_intent": "other",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.458,
+      "intent_confidence": 0.3887,
       "tokens": [
         "kalo",
         "bayar",
@@ -7050,8 +6759,8 @@
       "structure_id": "cancel_order_06",
       "error_type": "intent",
       "true_intent": "cancel_order",
-      "pred_intent": "other",
-      "intent_confidence": 0.2059,
+      "pred_intent": "remove_item",
+      "intent_confidence": 0.2034,
       "tokens": [
         "kayaknya",
         "gw",
@@ -7095,7 +6804,7 @@
       "error_type": "slot",
       "true_intent": "query_menu",
       "pred_intent": "query_menu",
-      "intent_confidence": 0.5596,
+      "intent_confidence": 0.6874,
       "tokens": [
         "kalo",
         "mineral",
@@ -7133,7 +6842,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.8915,
+      "intent_confidence": 0.9019,
       "tokens": [
         "menu",
         "yang",
@@ -7174,7 +6883,7 @@
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.7258,
+      "intent_confidence": 0.7736,
       "tokens": [
         "kalau",
         "mau",
@@ -7215,7 +6924,7 @@
       "error_type": "intent",
       "true_intent": "remove_item",
       "pred_intent": "cancel_order",
-      "intent_confidence": 0.3225,
+      "intent_confidence": 0.2694,
       "tokens": [
         "untuk",
         "no",
@@ -7251,12 +6960,41 @@
       ]
     },
     {
+      "text": "keranjang pesanannya direset total bro",
+      "structure_id": "cancel_order_14",
+      "error_type": "intent",
+      "true_intent": "cancel_order",
+      "pred_intent": "order_summary",
+      "intent_confidence": 0.3679,
+      "tokens": [
+        "keranjang",
+        "pesanannya",
+        "direset",
+        "total",
+        "bro"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
       "text": "menu yang paling spicy buat siang gini apa ya bro",
       "structure_id": "recommendation_09",
       "error_type": "slot",
       "true_intent": "recommendation",
       "pred_intent": "recommendation",
-      "intent_confidence": 0.8747,
+      "intent_confidence": 0.8751,
       "tokens": [
         "menu",
         "yang",
@@ -7295,53 +7033,12 @@
       ]
     },
     {
-      "text": "bisa ubah banyaknya pisang goreng jadi 2 gak mas",
-      "structure_id": "update_quantity_13",
-      "error_type": "intent",
-      "true_intent": "update_quantity",
-      "pred_intent": "update_note",
-      "intent_confidence": 0.4409,
-      "tokens": [
-        "bisa",
-        "ubah",
-        "banyaknya",
-        "pisang",
-        "goreng",
-        "jadi",
-        "2",
-        "gak",
-        "mas"
-      ],
-      "true_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ],
-      "pred_tags": [
-        "O",
-        "O",
-        "O",
-        "B-menu",
-        "I-menu",
-        "O",
-        "B-quantity",
-        "O",
-        "O"
-      ]
-    },
-    {
       "text": "orderin no 15 original nya 2 ya",
       "structure_id": "add_order_07",
-      "error_type": "both",
+      "error_type": "slot",
       "true_intent": "add_order",
-      "pred_intent": "order_summary",
-      "intent_confidence": 0.3752,
+      "pred_intent": "add_order",
+      "intent_confidence": 0.4211,
       "tokens": [
         "orderin",
         "no",
@@ -7376,7 +7073,7 @@
       "error_type": "intent",
       "true_intent": "update_quantity",
       "pred_intent": "update_note",
-      "intent_confidence": 0.5773,
+      "intent_confidence": 0.611,
       "tokens": [
         "bisa",
         "ganti",
@@ -7417,7 +7114,7 @@
       "error_type": "intent",
       "true_intent": "cancel_order",
       "pred_intent": "other",
-      "intent_confidence": 0.3606,
+      "intent_confidence": 0.3392,
       "tokens": [
         "kayaknya",
         "aku",
@@ -7461,7 +7158,7 @@
       "error_type": "intent",
       "true_intent": "update_quantity",
       "pred_intent": "update_note",
-      "intent_confidence": 0.4448,
+      "intent_confidence": 0.4095,
       "tokens": [
         "bisa",
         "ganti",
@@ -7495,11 +7192,81 @@
         "O",
         "O"
       ]
+    },
+    {
+      "text": "keranjang pesanannya direset total deh mba",
+      "structure_id": "cancel_order_14",
+      "error_type": "intent",
+      "true_intent": "cancel_order",
+      "pred_intent": "confirm_order",
+      "intent_confidence": 0.4309,
+      "tokens": [
+        "keranjang",
+        "pesanannya",
+        "direset",
+        "total",
+        "deh",
+        "mba"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
+    },
+    {
+      "text": "halo ada yang jaga di sana ga kak",
+      "structure_id": "greeting_09",
+      "error_type": "intent",
+      "true_intent": "greeting",
+      "pred_intent": "other",
+      "intent_confidence": 0.8083,
+      "tokens": [
+        "halo",
+        "ada",
+        "yang",
+        "jaga",
+        "di",
+        "sana",
+        "ga",
+        "kak"
+      ],
+      "true_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ],
+      "pred_tags": [
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O"
+      ]
     }
   ],
   "counts": {
     "test": 100,
-    "test_oov_menu": 41,
+    "test_oov_menu": 37,
     "test_slang": 50
   }
 }

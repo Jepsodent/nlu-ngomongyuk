@@ -10,7 +10,7 @@
     "batch_size": 32,
     "eval_batch_size": 64,
     "max_length": 64,
-    "epochs": 5,
+    "epochs": 10,
     "slot_loss_weight": 1.0,
     "seed": 42,
     "best_checkpoint_criterion": "(val_exact_match, val_slot_f1, val_intent_accuracy)"
@@ -25,21 +25,21 @@
       "trainable_params": 17687,
       "model_size_mb": 474.8,
       "peak_vram_mb": 524.4,
-      "train_seconds": 51.3,
-      "best_epoch": 5,
+      "train_seconds": 60.6,
+      "best_epoch": 9,
       "latency_ms": {
-        "mean": 10.6,
-        "p50": 9.02,
-        "p95": 15.0
+        "mean": 11.01,
+        "p50": 9.48,
+        "p95": 15.31
       },
-      "test_intent_acc": 0.755,
-      "test_macro_f1": 0.7572,
-      "test_slot_f1": 0.9279,
-      "test_exact_match": 0.693,
-      "oov_slot_f1": 0.7706,
-      "oov_exact_match": 0.4306,
-      "slang_intent_acc": 0.7,
-      "slang_exact_match": 0.64
+      "test_intent_acc": 0.794,
+      "test_macro_f1": 0.7884,
+      "test_slot_f1": 0.9304,
+      "test_exact_match": 0.716,
+      "oov_slot_f1": 0.7834,
+      "oov_exact_match": 0.4861,
+      "slang_intent_acc": 0.72,
+      "slang_exact_match": 0.6533
     },
     {
       "run_name": "e1_finetune",
@@ -50,21 +50,21 @@
       "trainable_params": 124459031,
       "model_size_mb": 474.8,
       "peak_vram_mb": 2388.5,
-      "train_seconds": 80.8,
+      "train_seconds": 170.8,
       "best_epoch": 4,
       "latency_ms": {
-        "mean": 10.69,
-        "p50": 9.38,
-        "p95": 15.4
+        "mean": 11.41,
+        "p50": 9.96,
+        "p95": 15.48
       },
-      "test_intent_acc": 0.846,
-      "test_macro_f1": 0.8319,
-      "test_slot_f1": 0.9688,
-      "test_exact_match": 0.803,
-      "oov_slot_f1": 0.7639,
-      "oov_exact_match": 0.6389,
-      "slang_intent_acc": 0.8,
-      "slang_exact_match": 0.74
+      "test_intent_acc": 0.859,
+      "test_macro_f1": 0.8496,
+      "test_slot_f1": 0.961,
+      "test_exact_match": 0.81,
+      "oov_slot_f1": 0.6695,
+      "oov_exact_match": 0.5139,
+      "slang_intent_acc": 0.82,
+      "slang_exact_match": 0.76
     },
     {
       "run_name": "e2_high_lr",
@@ -75,21 +75,21 @@
       "trainable_params": 124459031,
       "model_size_mb": 474.8,
       "peak_vram_mb": 2388.5,
-      "train_seconds": 81.9,
-      "best_epoch": 1,
+      "train_seconds": 167.3,
+      "best_epoch": 8,
       "latency_ms": {
-        "mean": 11.13,
-        "p50": 10.18,
-        "p95": 15.9
+        "mean": 11.35,
+        "p50": 9.98,
+        "p95": 15.58
       },
-      "test_intent_acc": 0.808,
-      "test_macro_f1": 0.7962,
-      "test_slot_f1": 0.8477,
-      "test_exact_match": 0.671,
-      "oov_slot_f1": 0.5691,
-      "oov_exact_match": 0.3333,
-      "slang_intent_acc": 0.6933,
-      "slang_exact_match": 0.5333
+      "test_intent_acc": 0.762,
+      "test_macro_f1": 0.7471,
+      "test_slot_f1": 0.8847,
+      "test_exact_match": 0.683,
+      "oov_slot_f1": 0.5429,
+      "oov_exact_match": 0.3611,
+      "slang_intent_acc": 0.6067,
+      "slang_exact_match": 0.54
     }
   ]
 }
