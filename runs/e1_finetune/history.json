@@ -1,57 +1,57 @@
 [
   {
     "epoch": 1,
-    "train_loss": 1.7813,
-    "val_loss": 0.9596,
+    "train_loss": 1.7864,
+    "val_loss": 0.9695,
     "train_intent_acc": 1.0,
-    "val_intent_acc": 0.88,
-    "train_slot_f1": 1.0,
-    "val_slot_f1": 0.9474,
-    "train_exact_match": 1.0,
-    "val_exact_match": 0.8482
+    "val_intent_acc": 0.8408,
+    "train_slot_f1": 0.9998,
+    "val_slot_f1": 0.9494,
+    "train_exact_match": 0.9997,
+    "val_exact_match": 0.8142
   },
   {
     "epoch": 2,
-    "train_loss": 0.5526,
-    "val_loss": 0.9402,
-    "train_intent_acc": 1.0,
-    "val_intent_acc": 0.8737,
-    "train_slot_f1": 1.0,
-    "val_slot_f1": 0.9481,
-    "train_exact_match": 1.0,
-    "val_exact_match": 0.8408
-  },
-  {
-    "epoch": 3,
-    "train_loss": 0.5449,
-    "val_loss": 0.9418,
+    "train_loss": 0.5533,
+    "val_loss": 0.9423,
     "train_intent_acc": 1.0,
     "val_intent_acc": 0.8418,
     "train_slot_f1": 1.0,
-    "val_slot_f1": 0.9535,
+    "val_slot_f1": 0.9446,
     "train_exact_match": 1.0,
-    "val_exact_match": 0.8121
+    "val_exact_match": 0.8068
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.5445,
+    "val_loss": 0.9199,
+    "train_intent_acc": 1.0,
+    "val_intent_acc": 0.8461,
+    "train_slot_f1": 1.0,
+    "val_slot_f1": 0.9501,
+    "train_exact_match": 1.0,
+    "val_exact_match": 0.8153
   },
   {
     "epoch": 4,
-    "train_loss": 0.5419,
-    "val_loss": 0.9291,
+    "train_loss": 0.5414,
+    "val_loss": 0.9181,
     "train_intent_acc": 1.0,
-    "val_intent_acc": 0.8652,
+    "val_intent_acc": 0.8694,
     "train_slot_f1": 1.0,
-    "val_slot_f1": 0.9528,
+    "val_slot_f1": 0.9515,
     "train_exact_match": 1.0,
-    "val_exact_match": 0.8344
+    "val_exact_match": 0.8397
   },
   {
     "epoch": 5,
-    "train_loss": 0.5405,
-    "val_loss": 0.928,
+    "train_loss": 0.5408,
+    "val_loss": 0.9296,
     "train_intent_acc": 1.0,
-    "val_intent_acc": 0.8609,
+    "val_intent_acc": 0.8482,
     "train_slot_f1": 1.0,
-    "val_slot_f1": 0.9528,
+    "val_slot_f1": 0.9501,
     "train_exact_match": 1.0,
-    "val_exact_match": 0.8312
+    "val_exact_match": 0.8174
   }
 ]

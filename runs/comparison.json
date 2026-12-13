@@ -24,22 +24,22 @@
       "total_params": 124459031,
       "trainable_params": 17687,
       "model_size_mb": 474.8,
-      "peak_vram_mb": null,
-      "train_seconds": 257.8,
+      "peak_vram_mb": 524.4,
+      "train_seconds": 51.3,
       "best_epoch": 5,
       "latency_ms": {
-        "mean": 26.06,
-        "p50": 24.36,
-        "p95": 36.45
+        "mean": 10.6,
+        "p50": 9.02,
+        "p95": 15.0
       },
-      "test_intent_acc": 0.759,
-      "test_macro_f1": 0.7593,
-      "test_slot_f1": 0.9278,
-      "test_exact_match": 0.699,
-      "oov_slot_f1": 0.7511,
+      "test_intent_acc": 0.755,
+      "test_macro_f1": 0.7572,
+      "test_slot_f1": 0.9279,
+      "test_exact_match": 0.693,
+      "oov_slot_f1": 0.7706,
       "oov_exact_match": 0.4306,
-      "slang_intent_acc": 0.7133,
-      "slang_exact_match": 0.6533
+      "slang_intent_acc": 0.7,
+      "slang_exact_match": 0.64
     },
     {
       "run_name": "e1_finetune",
@@ -49,22 +49,22 @@
       "total_params": 124459031,
       "trainable_params": 124459031,
       "model_size_mb": 474.8,
-      "peak_vram_mb": null,
-      "train_seconds": 623.4,
-      "best_epoch": 1,
+      "peak_vram_mb": 2388.5,
+      "train_seconds": 80.8,
+      "best_epoch": 4,
       "latency_ms": {
-        "mean": 20.43,
-        "p50": 19.96,
-        "p95": 23.98
+        "mean": 10.69,
+        "p50": 9.38,
+        "p95": 15.4
       },
-      "test_intent_acc": 0.914,
-      "test_macro_f1": 0.914,
-      "test_slot_f1": 0.9564,
-      "test_exact_match": 0.856,
-      "oov_slot_f1": 0.6337,
-      "oov_exact_match": 0.4861,
-      "slang_intent_acc": 0.86,
-      "slang_exact_match": 0.7733
+      "test_intent_acc": 0.846,
+      "test_macro_f1": 0.8319,
+      "test_slot_f1": 0.9688,
+      "test_exact_match": 0.803,
+      "oov_slot_f1": 0.7639,
+      "oov_exact_match": 0.6389,
+      "slang_intent_acc": 0.8,
+      "slang_exact_match": 0.74
     },
     {
       "run_name": "e2_high_lr",
@@ -74,22 +74,22 @@
       "total_params": 124459031,
       "trainable_params": 124459031,
       "model_size_mb": 474.8,
-      "peak_vram_mb": null,
-      "train_seconds": 496.9,
-      "best_epoch": 5,
+      "peak_vram_mb": 2388.5,
+      "train_seconds": 81.9,
+      "best_epoch": 1,
       "latency_ms": {
-        "mean": 20.28,
-        "p50": 19.85,
-        "p95": 22.96
+        "mean": 11.13,
+        "p50": 10.18,
+        "p95": 15.9
       },
-      "test_intent_acc": 0.798,
-      "test_macro_f1": 0.77,
-      "test_slot_f1": 0.9407,
-      "test_exact_match": 0.743,
-      "oov_slot_f1": 0.7048,
-      "oov_exact_match": 0.5,
-      "slang_intent_acc": 0.68,
-      "slang_exact_match": 0.6067
+      "test_intent_acc": 0.808,
+      "test_macro_f1": 0.7962,
+      "test_slot_f1": 0.8477,
+      "test_exact_match": 0.671,
+      "oov_slot_f1": 0.5691,
+      "oov_exact_match": 0.3333,
+      "slang_intent_acc": 0.6933,
+      "slang_exact_match": 0.5333
     }
   ]
 }

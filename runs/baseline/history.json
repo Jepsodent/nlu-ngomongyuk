@@ -1,57 +1,57 @@
 [
   {
     "epoch": 1,
-    "train_loss": 2.7038,
-    "val_loss": 1.6179,
-    "train_intent_acc": 0.8837,
-    "val_intent_acc": 0.6369,
-    "train_slot_f1": 0.9438,
-    "val_slot_f1": 0.8337,
-    "train_exact_match": 0.8316,
-    "val_exact_match": 0.5276
+    "train_loss": 2.713,
+    "val_loss": 1.6234,
+    "train_intent_acc": 0.8729,
+    "val_intent_acc": 0.6062,
+    "train_slot_f1": 0.9496,
+    "val_slot_f1": 0.8432,
+    "train_exact_match": 0.8253,
+    "val_exact_match": 0.5011
   },
   {
     "epoch": 2,
-    "train_loss": 1.1338,
-    "val_loss": 1.3936,
-    "train_intent_acc": 0.9232,
-    "val_intent_acc": 0.6645,
-    "train_slot_f1": 0.9869,
-    "val_slot_f1": 0.9223,
-    "train_exact_match": 0.9117,
-    "val_exact_match": 0.6115
+    "train_loss": 1.1401,
+    "val_loss": 1.3868,
+    "train_intent_acc": 0.9497,
+    "val_intent_acc": 0.7038,
+    "train_slot_f1": 0.9874,
+    "val_slot_f1": 0.9174,
+    "train_exact_match": 0.9377,
+    "val_exact_match": 0.6507
   },
   {
     "epoch": 3,
-    "train_loss": 0.9528,
-    "val_loss": 1.3402,
-    "train_intent_acc": 0.9654,
-    "val_intent_acc": 0.7219,
-    "train_slot_f1": 0.9943,
-    "val_slot_f1": 0.9321,
-    "train_exact_match": 0.9584,
-    "val_exact_match": 0.673
+    "train_loss": 0.9605,
+    "val_loss": 1.3076,
+    "train_intent_acc": 0.9726,
+    "val_intent_acc": 0.7166,
+    "train_slot_f1": 0.9934,
+    "val_slot_f1": 0.9347,
+    "train_exact_match": 0.9648,
+    "val_exact_match": 0.672
   },
   {
     "epoch": 4,
-    "train_loss": 0.9009,
-    "val_loss": 1.2977,
-    "train_intent_acc": 0.9774,
-    "val_intent_acc": 0.7367,
-    "train_slot_f1": 0.9956,
-    "val_slot_f1": 0.9376,
+    "train_loss": 0.8979,
+    "val_loss": 1.2818,
+    "train_intent_acc": 0.9777,
+    "val_intent_acc": 0.741,
+    "train_slot_f1": 0.9952,
+    "val_slot_f1": 0.9361,
     "train_exact_match": 0.972,
-    "val_exact_match": 0.6932
+    "val_exact_match": 0.6943
   },
   {
     "epoch": 5,
-    "train_loss": 0.8721,
-    "val_loss": 1.2711,
-    "train_intent_acc": 0.981,
-    "val_intent_acc": 0.741,
-    "train_slot_f1": 0.996,
-    "val_slot_f1": 0.935,
-    "train_exact_match": 0.9756,
-    "val_exact_match": 0.6943
+    "train_loss": 0.8734,
+    "val_loss": 1.271,
+    "train_intent_acc": 0.984,
+    "val_intent_acc": 0.7495,
+    "train_slot_f1": 0.9952,
+    "val_slot_f1": 0.9354,
+    "train_exact_match": 0.9783,
+    "val_exact_match": 0.7017
   }
 ]

@@ -5,7 +5,7 @@
   "args": {
     "run_name": "baseline",
     "model_name": "indobenchmark/indobert-base-p1",
-    "data": "data/processed",
+    "data": "data\\processed",
     "output": "runs",
     "freeze_encoder": "True",
     "epochs": "5",
@@ -19,37 +19,37 @@
     "label_smoothing": "0.1",
     "dropout": "0.3",
     "seed": "42",
-    "fp16": "False",
+    "fp16": "True",
     "max_train_samples": "None",
     "device": "None"
   },
-  "device": "cpu",
-  "gpu": "x86_64",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
   "parameters": {
     "total": 124459031,
     "trainable": 17687,
     "frozen": 124441344
   },
   "model_size_mb": 474.8,
-  "peak_vram_mb": null,
-  "train_seconds": 257.8,
+  "peak_vram_mb": 524.4,
+  "train_seconds": 51.3,
   "best_epoch": 5,
-  "best_val_exact_match": 0.6943,
+  "best_val_exact_match": 0.7017,
   "latency_ms": {
-    "mean": 26.06,
-    "p50": 24.36,
-    "p95": 36.45
+    "mean": 10.6,
+    "p50": 9.02,
+    "p95": 15.0
   },
   "metrics": {
     "n": 1000,
-    "intent_accuracy": 0.759,
-    "intent_macro_precision": 0.7922,
-    "intent_macro_recall": 0.7688,
-    "intent_macro_f1": 0.7593,
-    "slot_precision": 0.9386,
-    "slot_recall": 0.9173,
-    "slot_f1": 0.9278,
-    "exact_match": 0.699,
+    "intent_accuracy": 0.755,
+    "intent_macro_precision": 0.7912,
+    "intent_macro_recall": 0.7642,
+    "intent_macro_f1": 0.7572,
+    "slot_precision": 0.9374,
+    "slot_recall": 0.9187,
+    "slot_f1": 0.9279,
+    "exact_match": 0.693,
     "intent_per_class": {
       "greeting": {
         "precision": 1.0,
@@ -58,9 +58,9 @@
         "support": 84
       },
       "query_menu": {
-        "precision": 0.8257,
+        "precision": 0.8333,
         "recall": 1.0,
-        "f1": 0.9045,
+        "f1": 0.9091,
         "support": 90
       },
       "recommendation": {
@@ -76,59 +76,59 @@
         "support": 90
       },
       "remove_item": {
-        "precision": 0.5978,
-        "recall": 0.6111,
-        "f1": 0.6044,
+        "precision": 0.6386,
+        "recall": 0.5889,
+        "f1": 0.6127,
         "support": 90
       },
       "update_quantity": {
-        "precision": 0.5868,
-        "recall": 0.7889,
-        "f1": 0.673,
+        "precision": 0.5606,
+        "recall": 0.8222,
+        "f1": 0.6667,
         "support": 90
       },
       "update_note": {
-        "precision": 0.6966,
-        "recall": 0.6889,
-        "f1": 0.6927,
+        "precision": 0.7229,
+        "recall": 0.6667,
+        "f1": 0.6936,
         "support": 90
       },
       "order_summary": {
-        "precision": 0.6333,
+        "precision": 0.5984,
         "recall": 1.0,
-        "f1": 0.7755,
+        "f1": 0.7488,
         "support": 76
       },
       "confirm_order": {
-        "precision": 0.9167,
+        "precision": 0.9706,
         "recall": 0.9706,
-        "f1": 0.9429,
+        "f1": 0.9706,
         "support": 68
       },
       "cancel_order": {
-        "precision": 0.8378,
-        "recall": 0.3444,
-        "f1": 0.4882,
+        "precision": 0.7857,
+        "recall": 0.3667,
+        "f1": 0.5,
         "support": 90
       },
       "repeat": {
-        "precision": 0.9438,
+        "precision": 0.9655,
         "recall": 1.0,
-        "f1": 0.9711,
+        "f1": 0.9825,
         "support": 84
       },
       "other": {
-        "precision": 0.5217,
-        "recall": 0.6316,
-        "f1": 0.5714,
+        "precision": 0.4725,
+        "recall": 0.5658,
+        "f1": 0.515,
         "support": 76
       }
     },
     "slot_per_type": {
       "menu": {
-        "precision": 0.9418,
+        "precision": 0.9468,
         "recall": 0.9889,
-        "f1": 0.9648,
+        "f1": 0.9674,
         "support": 180
       },
       "menu_number": {
@@ -150,9 +150,9 @@
         "support": 150
       },
       "variant": {
-        "precision": 0.9694,
-        "recall": 0.6333,
-        "f1": 0.7661,
+        "precision": 0.9505,
+        "recall": 0.64,
+        "f1": 0.7649,
         "support": 150
       }
     },
@@ -165,32 +165,37 @@
       {
         "gold": "update_note",
         "pred": "update_quantity",
-        "count": 25
+        "count": 28
       },
       {
         "gold": "cancel_order",
         "pred": "remove_item",
-        "count": 25
+        "count": 23
       },
       {
         "gold": "remove_item",
         "pred": "update_quantity",
-        "count": 21
+        "count": 22
       },
       {
         "gold": "add_order",
         "pred": "order_summary",
-        "count": 19
-      },
-      {
-        "gold": "update_quantity",
-        "pred": "update_note",
-        "count": 17
+        "count": 21
       },
       {
         "gold": "other",
         "pred": "order_summary",
-        "count": 14
+        "count": 19
+      },
+      {
+        "gold": "cancel_order",
+        "pred": "other",
+        "count": 16
+      },
+      {
+        "gold": "update_quantity",
+        "pred": "update_note",
+        "count": 15
       },
       {
         "gold": "other",
@@ -199,13 +204,8 @@
       },
       {
         "gold": "cancel_order",
-        "pred": "other",
-        "count": 13
-      },
-      {
-        "gold": "add_order",
-        "pred": "remove_item",
-        "count": 12
+        "pred": "order_summary",
+        "count": 11
       }
     ]
   }

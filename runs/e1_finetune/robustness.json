@@ -5,10 +5,10 @@
     "intent_macro_precision": 1.0,
     "intent_macro_recall": 1.0,
     "intent_macro_f1": 1.0,
-    "slot_precision": 0.5704,
-    "slot_recall": 0.713,
-    "slot_f1": 0.6337,
-    "exact_match": 0.4861,
+    "slot_precision": 0.712,
+    "slot_recall": 0.8241,
+    "slot_f1": 0.7639,
+    "exact_match": 0.6389,
     "intent_per_class": {
       "greeting": {
         "precision": 0.0,
@@ -85,9 +85,9 @@
     },
     "slot_per_type": {
       "menu": {
-        "precision": 0.4713,
-        "recall": 0.5694,
-        "f1": 0.5157,
+        "precision": 0.6883,
+        "recall": 0.7361,
+        "f1": 0.7114,
         "support": 72
       },
       "menu_ref": {
@@ -113,14 +113,14 @@
   },
   "test_slang": {
     "n": 150,
-    "intent_accuracy": 0.86,
-    "intent_macro_precision": 0.886,
-    "intent_macro_recall": 0.8689,
-    "intent_macro_f1": 0.8518,
-    "slot_precision": 0.8929,
-    "slot_recall": 0.8929,
-    "slot_f1": 0.8929,
-    "exact_match": 0.7733,
+    "intent_accuracy": 0.8,
+    "intent_macro_precision": 0.852,
+    "intent_macro_recall": 0.8323,
+    "intent_macro_f1": 0.7898,
+    "slot_precision": 0.9186,
+    "slot_recall": 0.9405,
+    "slot_f1": 0.9294,
+    "exact_match": 0.74,
     "intent_per_class": {
       "greeting": {
         "precision": 1.0,
@@ -147,9 +147,9 @@
         "support": 12
       },
       "remove_item": {
-        "precision": 0.5,
+        "precision": 0.3889,
         "recall": 1.0,
-        "f1": 0.6667,
+        "f1": 0.56,
         "support": 7
       },
       "update_quantity": {
@@ -160,14 +160,14 @@
       },
       "update_note": {
         "precision": 1.0,
-        "recall": 0.8333,
-        "f1": 0.9091,
+        "recall": 1.0,
+        "f1": 1.0,
         "support": 6
       },
       "order_summary": {
-        "precision": 0.7273,
+        "precision": 0.6957,
         "recall": 1.0,
-        "f1": 0.8421,
+        "f1": 0.8205,
         "support": 16
       },
       "confirm_order": {
@@ -178,28 +178,28 @@
       },
       "cancel_order": {
         "precision": 1.0,
-        "recall": 0.619,
-        "f1": 0.7647,
+        "recall": 0.2857,
+        "f1": 0.4444,
         "support": 21
       },
       "repeat": {
-        "precision": 0.7143,
+        "precision": 0.5556,
         "recall": 1.0,
-        "f1": 0.8333,
+        "f1": 0.7143,
         "support": 10
       },
       "other": {
-        "precision": 0.8571,
-        "recall": 0.5455,
-        "f1": 0.6667,
+        "precision": 0.75,
+        "recall": 0.2727,
+        "f1": 0.4,
         "support": 11
       }
     },
     "slot_per_type": {
       "menu": {
-        "precision": 0.8519,
+        "precision": 0.8846,
         "recall": 1.0,
-        "f1": 0.92,
+        "f1": 0.9388,
         "support": 23
       },
       "menu_number": {
@@ -221,13 +221,18 @@
         "support": 18
       },
       "variant": {
-        "precision": 0.5556,
-        "recall": 0.3571,
-        "f1": 0.4348,
+        "precision": 0.75,
+        "recall": 0.6429,
+        "f1": 0.6923,
         "support": 14
       }
     },
     "top_intent_confusions": [
+      {
+        "gold": "cancel_order",
+        "pred": "repeat",
+        "count": 8
+      },
       {
         "gold": "add_order",
         "pred": "remove_item",
@@ -235,13 +240,13 @@
       },
       {
         "gold": "cancel_order",
-        "pred": "order_summary",
-        "count": 4
+        "pred": "remove_item",
+        "count": 5
       },
       {
-        "gold": "cancel_order",
-        "pred": "repeat",
-        "count": 4
+        "gold": "other",
+        "pred": "order_summary",
+        "count": 5
       },
       {
         "gold": "other",
@@ -249,18 +254,13 @@
         "count": 3
       },
       {
-        "gold": "other",
+        "gold": "cancel_order",
         "pred": "order_summary",
         "count": 2
       },
       {
         "gold": "greeting",
         "pred": "other",
-        "count": 1
-      },
-      {
-        "gold": "update_note",
-        "pred": "remove_item",
         "count": 1
       }
     ]
